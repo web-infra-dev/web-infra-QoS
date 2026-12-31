@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       rstack:
-        specifier: ^0.9.1
-        version: 0.9.1
+        specifier: ^0.10.3
+        version: 0.10.3
 
   scripts:
     dependencies:
@@ -57,8 +57,8 @@ importers:
         specifier: ^2.4.35
         version: 2.4.35
       '@arco-design/web-react':
-        specifier: ^2.66.18
-        version: 2.66.18(@types/react@19.3.0)(react-dom@19.3.1)(react@19.3.1)
+        specifier: ^2.66.20
+        version: 2.66.20(@types/react@19.3.4)(react-dom@19.3.1)(react@19.3.1)
       dayjs:
         specifier: ^1.11.23
         version: 1.11.23
@@ -72,30 +72,30 @@ importers:
         specifier: ^19.3.1
         version: 19.3.1(react@19.3.1)
       react-router-dom:
-        specifier: ^7.18.5
-        version: 7.18.5(react-dom@19.3.1)(react@19.3.1)
+        specifier: ^7.18.8
+        version: 7.18.8(@types/react@19.3.4)(react-dom@19.3.1)(react@19.3.1)
       styled-components:
-        specifier: 6.6.0
-        version: 6.6.0(react-dom@19.3.1)(react@19.3.1)
+        specifier: 6.7.0
+        version: 6.7.0(react-dom@19.3.1)(react@19.3.1)
     devDependencies:
       '@modern-js/tsconfig':
-        specifier: ^3.11.3
-        version: 3.11.3
+        specifier: ^3.19.0
+        version: 3.20.0
       '@rsbuild/plugin-react':
-        specifier: ^2.1.1
-        version: 2.1.1(@rsbuild/core@2.3.2)
+        specifier: ^2.1.2
+        version: 2.1.2(@rsbuild/core@2.4.0)
       '@rsbuild/plugin-sass':
-        specifier: ^2.0.1
-        version: 2.0.1(@rsbuild/core@2.3.2)
+        specifier: ^2.1.1
+        version: 2.1.1(@rsbuild/core@2.4.0)
       '@types/node':
-        specifier: ^22.20.5
-        version: 22.20.5
+        specifier: ^22.20.8
+        version: 22.20.8
       '@types/react':
-        specifier: ^19.3.0
-        version: 19.3.0
+        specifier: ^19.3.4
+        version: 19.3.4
       '@types/react-dom':
         specifier: ^19.3.0
-        version: 19.3.0(@types/react@19.3.0)
+        version: 19.3.0(@types/react@19.3.4)
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -294,8 +294,8 @@ packages:
       color: 3.2.1
     dev: false
 
-  /@arco-design/web-react@2.66.18(@types/react@19.3.0)(react-dom@19.3.1)(react@19.3.1):
-    resolution: {integrity: sha512-DfJ6jeqOE3IzoO3pIdBQFGNVl1ISGz1S1jmMKBkefmpMg7nAAHESq/70zkjvzJThiFFDL41NHNZzefj4DEMvzA==}
+  /@arco-design/web-react@2.66.20(@types/react@19.3.4)(react-dom@19.3.1)(react@19.3.1):
+    resolution: {integrity: sha512-Sqv/k5XYtJ7a7W8e3cTY008awiByAJOAOkgzUNzxkmJswcQRFa7CYFkrLzQgCgYeDYiI3AxPoen+qKE0xPwtKw==}
     peerDependencies:
       react: '>=16'
       react-dom: '>=16'
@@ -310,7 +310,7 @@ packages:
       number-precision: 1.6.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      react-focus-lock: 2.13.2(@types/react@19.3.0)(react@19.3.1)
+      react-focus-lock: 2.13.2(@types/react@19.3.4)(react@19.3.1)
       react-is: 18.3.1
       react-transition-group: 4.4.5(react-dom@19.3.1)(react@19.3.1)
       resize-observer-polyfill: 1.5.1
@@ -319,102 +319,6 @@ packages:
     transitivePeerDependencies:
       - '@types/react'
     dev: false
-
-  /@ast-grep/napi-darwin-arm64@0.51.1:
-    resolution: {integrity: sha512-kc9phT4a0wpM2GAjqn+RySI/pS7hET78TOvsjTdFeEnZ7tdh887wyqjp6+J1ZxVw+/N66m7TauoSLIzkqdeR1Q==}
-    engines: {node: '>= 10'}
-    cpu: [arm64]
-    os: [darwin]
-    requiresBuild: true
-    dev: true
-    optional: true
-
-  /@ast-grep/napi-darwin-x64@0.51.1:
-    resolution: {integrity: sha512-dB8Dm+B/aNPAxt6YUQEL3RWF/De9kbW/gdkG780lOpPOMD72injLbupiH/D1k6M76z6mTvqPQlTzTlXGmuxu3Q==}
-    engines: {node: '>= 10'}
-    cpu: [x64]
-    os: [darwin]
-    requiresBuild: true
-    dev: true
-    optional: true
-
-  /@ast-grep/napi-linux-arm64-gnu@0.51.1:
-    resolution: {integrity: sha512-oUV+9XSdBwgMOneaG4qrDgDlbKOex/nwZ/xxN/LtrxHAN3y2DvUqG5Ds952F/shXJUxjqPRqsGUnB4chTpoj4Q==}
-    engines: {node: '>= 10'}
-    cpu: [arm64]
-    os: [linux]
-    requiresBuild: true
-    dev: true
-    optional: true
-
-  /@ast-grep/napi-linux-arm64-musl@0.51.1:
-    resolution: {integrity: sha512-KvCR7JDFMAeEz7Ev84wkQOxCl8xJ/hZ3K2ps2Y0ZM52VrrAheT4Z7VmCTcYp8PZgO+DdocUP6WomCrYv1iEdFA==}
-    engines: {node: '>= 10'}
-    cpu: [arm64]
-    os: [linux]
-    requiresBuild: true
-    dev: true
-    optional: true
-
-  /@ast-grep/napi-linux-x64-gnu@0.51.1:
-    resolution: {integrity: sha512-qjPDrnHd6mO3JfQS4VZRN5/W1as58y2jgb6sdZcSHvKvpwpYgt9Rlr37r6cwH8riA4uNpATrVH4jMnsAgZGYKg==}
-    engines: {node: '>= 10'}
-    cpu: [x64]
-    os: [linux]
-    requiresBuild: true
-    dev: true
-    optional: true
-
-  /@ast-grep/napi-linux-x64-musl@0.51.1:
-    resolution: {integrity: sha512-KOmiN+hwt83aldhV7YvczKZb4hBDk+cksECV7r3Mtc67MkpBHt1scrp7NsjGS8jZf8NRLTptpODVy9tyFG4znw==}
-    engines: {node: '>= 10'}
-    cpu: [x64]
-    os: [linux]
-    requiresBuild: true
-    dev: true
-    optional: true
-
-  /@ast-grep/napi-win32-arm64-msvc@0.51.1:
-    resolution: {integrity: sha512-cMeOau20XOTpPoiAfwdE/ZhowXuxJerqn8MweyJOVxMwSMinQwAyrixeFXC/2oBff0j/UC5/DhnLL/Vg385MFA==}
-    engines: {node: '>= 10'}
-    cpu: [arm64]
-    os: [win32]
-    requiresBuild: true
-    dev: true
-    optional: true
-
-  /@ast-grep/napi-win32-ia32-msvc@0.51.1:
-    resolution: {integrity: sha512-eOnpllchxkhlWLMOUk0gZNACVwLn+j50foGScB7RF312ApHhPMjY+hIlTpTFUKgDqF74U7AODOba7Xsg52M1MQ==}
-    engines: {node: '>= 10'}
-    cpu: [ia32]
-    os: [win32]
-    requiresBuild: true
-    dev: true
-    optional: true
-
-  /@ast-grep/napi-win32-x64-msvc@0.51.1:
-    resolution: {integrity: sha512-MVgY2fgh/VHFLa+gpIPZLgwoXWeBIwz7gfJh79l71b9pJJm1F3c5fKzZNClnP362gV1e+svtJ0XiJXTUnCf52w==}
-    engines: {node: '>= 10'}
-    cpu: [x64]
-    os: [win32]
-    requiresBuild: true
-    dev: true
-    optional: true
-
-  /@ast-grep/napi@0.51.1:
-    resolution: {integrity: sha512-pdIyBOsQy9E46s8W9qcEH9ZDjx5nacxnn0cP+17qTuM6D1YoIvKlaz8n8yE1dkTAP59yjCp2t3cpMnacq2YJkw==}
-    engines: {node: '>= 10'}
-    optionalDependencies:
-      '@ast-grep/napi-darwin-arm64': 0.51.1
-      '@ast-grep/napi-darwin-x64': 0.51.1
-      '@ast-grep/napi-linux-arm64-gnu': 0.51.1
-      '@ast-grep/napi-linux-arm64-musl': 0.51.1
-      '@ast-grep/napi-linux-x64-gnu': 0.51.1
-      '@ast-grep/napi-linux-x64-musl': 0.51.1
-      '@ast-grep/napi-win32-arm64-msvc': 0.51.1
-      '@ast-grep/napi-win32-ia32-msvc': 0.51.1
-      '@ast-grep/napi-win32-x64-msvc': 0.51.1
-    dev: true
 
   /@babel/runtime@7.23.2:
     resolution: {integrity: sha512-mM8eg4yl5D6i3lu2QKPuPH4FArvJ8KhTofbE7jwMUv9KX5mBvwPAqnV3MlyBNqdp9RyRKP6Yck8TrfYrPvX3bg==}
@@ -476,8 +380,8 @@ packages:
       call-bind: 1.0.5
     dev: false
 
-  /@modern-js/tsconfig@3.11.3:
-    resolution: {integrity: sha512-ay1DTJ/Q8bp2P5rk9fr3WrvQEJw5atfDfH7PsW5iigH0BkWFCtAoReAR4nc/kzfIDDdk4MzWEaP3N4RzN6s0PQ==}
+  /@modern-js/tsconfig@3.20.0:
+    resolution: {integrity: sha512-re465/2sEKwAJdT0A6ze2e69ghgA2bSxckBCbkJFyEdTQWVPaIrhOvAtIVf+0xWFd9HewcZaAcnRof0CWIzc6A==}
     dev: true
 
   /@napi-rs/wasm-runtime@1.2.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3):
@@ -491,6 +395,20 @@ packages:
       '@emnapi/core': 2.0.0-beta.3
       '@emnapi/runtime': 2.0.0-beta.3
       '@tybys/wasm-util': 0.10.3
+    dev: true
+    optional: true
+
+  /@napi-rs/wasm-runtime@1.3.1(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3):
+    resolution: {integrity: sha512-HwDMQm8QfcE7bkg1ufyYB6N+cQ6weleHcU7WDwqviUmO5NLdxQCVd+TSXuLuor5moiGiH74mYsJUNhyI21wjzQ==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
+    requiresBuild: true
+    peerDependencies:
+      '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6 || 2.0.0-rc.1
+      '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6 || 2.0.0-rc.1
+    dependencies:
+      '@emnapi/core': 2.0.0-beta.3
+      '@emnapi/runtime': 2.0.0-beta.3
+      '@tybys/wasm-util': 0.11.3
     dev: true
     optional: true
 
@@ -658,8 +576,8 @@ packages:
     dev: true
     optional: true
 
-  /@rsbuild/core@2.3.2:
-    resolution: {integrity: sha512-1mjHhBYX1Z+knee55SV/+6KsEVmdjEQ1h73VzXUQYD+sfncuN+6+duVx7nYYVXz1zBP4QfpQt+74gTNAxKz+Hg==}
+  /@rsbuild/core@2.3.10:
+    resolution: {integrity: sha512-XNxlOagAU9yMszSZLmOOO1CSNbSEErg7Y4S8PxjE8OreJCjWb5PFfEc/xtpzULtM2ZqFShMLzQ5XsAD7BwIE2A==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -668,45 +586,61 @@ packages:
       core-js:
         optional: true
     dependencies:
-      '@rspack/core': 2.3.2(@swc/helpers@0.5.24)
+      '@rspack/core': 2.3.7(@swc/helpers@0.5.24)
       '@swc/helpers': 0.5.24
     transitivePeerDependencies:
       - '@module-federation/runtime-tools'
     dev: true
 
-  /@rsbuild/plugin-react@2.1.1(@rsbuild/core@2.3.2):
-    resolution: {integrity: sha512-tLtUedsRtTLS6M4VtwzI6aakFLOFdgl9Sh1ZNBWvxb0Te3EnHrppaE7UiYEmDUXQDJ50gfr6yyirtxY5N6moyg==}
+  /@rsbuild/core@2.4.0:
+    resolution: {integrity: sha512-8SHcguDw+Kc1gG7HAo5mzDqfjVw+Wn6mYJkmN9btr1mQEWYsfzlHNxwILvlXS/DG4pYUY/pwoEUwJcl3ti6T9A==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
+    peerDependencies:
+      core-js: '>= 3.0.0'
+    peerDependenciesMeta:
+      core-js:
+        optional: true
+    dependencies:
+      '@rspack/core': 2.4.0(@swc/helpers@0.5.24)
+      '@swc/helpers': 0.5.24
+    transitivePeerDependencies:
+      - '@module-federation/runtime-tools'
+    dev: true
+
+  /@rsbuild/plugin-react@2.1.2(@rsbuild/core@2.4.0):
+    resolution: {integrity: sha512-nnosN3t5a7TOowTxB6hxgmyvlG+RsVoFCXG3q7q/xlMFkdJQ+P9opP+rNjc+Ra9L3AVTjNiY7Ph62QFPPxRdKg==}
     peerDependencies:
       '@rsbuild/core': ^2.0.0
     peerDependenciesMeta:
       '@rsbuild/core':
         optional: true
     dependencies:
-      '@rsbuild/core': 2.3.2
-      '@rspack/plugin-react-refresh': 2.0.2(react-refresh@0.19.0)
+      '@rsbuild/core': 2.4.0
+      '@rspack/plugin-react-refresh': 2.0.4(react-refresh@0.19.0)
       react-refresh: 0.19.0
     transitivePeerDependencies:
       - '@rspack/core'
     dev: true
 
-  /@rsbuild/plugin-sass@2.0.1(@rsbuild/core@2.3.2):
-    resolution: {integrity: sha512-BZRpVTZW+za+sv84nYYdIjR7XwVqyS8+1wAha/7BvQ1igdzlmT6xPd6h4jTWfNzdHuzIHZsuWY7kPS/ybzcndA==}
+  /@rsbuild/plugin-sass@2.1.1(@rsbuild/core@2.4.0):
+    resolution: {integrity: sha512-nzhGKKt8COeRWE7tOpTcxudV+jH6De1+T9zTDKQfQrc6xNjawnu1wFkIMblzcQ3I/UGByxamXCyRR73uQYLtuw==}
     peerDependencies:
       '@rsbuild/core': ^2.0.0
     peerDependenciesMeta:
       '@rsbuild/core':
         optional: true
     dependencies:
-      '@rsbuild/core': 2.3.2
+      '@rsbuild/core': 2.4.0
       deepmerge: 4.3.1
       loader-utils: 2.0.4
-      postcss: 8.5.15
+      postcss: 8.5.35
       reduce-configs: 2.0.1
-      sass-embedded: 1.100.0
+      sass-embedded: 1.109.0
     dev: true
 
-  /@rslib/core@1.0.7:
-    resolution: {integrity: sha512-ew5zQApPo/MuNgsOoE//33gNzWJZEQopLX5/wDUdSxIZ5aKcW/ZDYZxuAWiw16EI6L51bh6WEKB9im1CeQQEAA==}
+  /@rslib/core@1.1.5:
+    resolution: {integrity: sha512-vmcfkY+S531ezX26tudXztzfszlnl4rV5VCfU7dlsZhasQCrZF7vLA4tkaMDuDm18WcX7wwmraFEvzV1SKIQFw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -718,15 +652,16 @@ packages:
       typescript:
         optional: true
     dependencies:
-      '@rsbuild/core': 2.3.2
-      rsbuild-plugin-dts: 1.0.7(@rsbuild/core@2.3.2)
+      '@rsbuild/core': 2.4.0
+      rsbuild-plugin-dts: 1.1.5(@rsbuild/core@2.4.0)
     transitivePeerDependencies:
       - '@module-federation/runtime-tools'
+      - '@swc-next/parser-wasm'
       - core-js
     dev: true
 
-  /@rslint/core@0.10.1:
-    resolution: {integrity: sha512-rTpjaFiM2NmYPUg0bx2VeSrvW60WG38+zCe55i42cafBet/xS2JrB0no+2sGDb7qle0MQWYzXPqfaWPW6o1X2g==}
+  /@rslint/core@0.11.2:
+    resolution: {integrity: sha512-OjKJFSCPIDyVQc//hjSV9eUzMfClNHzRh1DTLmoAdyDClPxKrApA6nj6sjdyDQcGkecj8zloCRiTdpG8g2jaCw==}
     hasBin: true
     peerDependencies:
       jiti: ^2.7.0
@@ -734,162 +669,242 @@ packages:
       jiti:
         optional: true
     optionalDependencies:
-      '@rslint/native-darwin-arm64': 0.10.1
-      '@rslint/native-darwin-x64': 0.10.1
-      '@rslint/native-linux-arm64-gnu': 0.10.1
-      '@rslint/native-linux-arm64-musl': 0.10.1
-      '@rslint/native-linux-x64-gnu': 0.10.1
-      '@rslint/native-linux-x64-musl': 0.10.1
-      '@rslint/native-win32-arm64-msvc': 0.10.1
-      '@rslint/native-win32-x64-msvc': 0.10.1
+      '@rslint/native-darwin-arm64': 0.11.2
+      '@rslint/native-darwin-x64': 0.11.2
+      '@rslint/native-linux-arm64-gnu': 0.11.2
+      '@rslint/native-linux-arm64-musl': 0.11.2
+      '@rslint/native-linux-x64-gnu': 0.11.2
+      '@rslint/native-linux-x64-musl': 0.11.2
+      '@rslint/native-win32-arm64-msvc': 0.11.2
+      '@rslint/native-win32-x64-msvc': 0.11.2
     dev: true
 
-  /@rslint/native-darwin-arm64@0.10.1:
-    resolution: {integrity: sha512-ZAWSPPTiPxlIqdTpCVyzg12f8A8cpadwLCd/BDWGInlOFQXdXud5GOw+N0KpGu7H8gzG7lNESaBk3JA0Wdv3Ag==}
+  /@rslint/native-darwin-arm64@0.11.2:
+    resolution: {integrity: sha512-kqLtpW4SCSA4yal4fnEzjxRUWtMwcjp67ri547aG5x8IwKMS7fZyJTZjyycn6tiCaeYzEqzC3iWxhxUGlFHIuw==}
     cpu: [arm64]
     os: [darwin]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rslint/native-darwin-x64@0.10.1:
-    resolution: {integrity: sha512-n28x01hRuX524Ax/O5YglhzLbrPm3GBnGVkrFGf8nqUBYmNkZ8B24NvUIabebL4PGw2csGM5VplOfTKr5FcszA==}
+  /@rslint/native-darwin-x64@0.11.2:
+    resolution: {integrity: sha512-qTWjgQAppQATzDyxx/IeHSbz6ePg4EvO8aGXn/fyqGGrBGLs0MwwIdaIjb/B4gZaAlsPgErjE9+/kRezGeXZgw==}
     cpu: [x64]
     os: [darwin]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rslint/native-linux-arm64-gnu@0.10.1:
-    resolution: {integrity: sha512-lnoAED0kuWg+XiXUdVPqt1MqFqamgrngm3hnk6hMm9r7oqbDxoqkUAjCeEMOh251dneYV0Q79cX+gj9qy3DvGg==}
+  /@rslint/native-linux-arm64-gnu@0.11.2:
+    resolution: {integrity: sha512-yKZJiLy7ulU3LaRscaozHGXwVmTOjeyNjXpAWIp8eubE4jx54DyuNeNmBUYiCFqAk2qg/Fkkil4gzuNzL7R72g==}
     cpu: [arm64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rslint/native-linux-arm64-musl@0.10.1:
-    resolution: {integrity: sha512-E4+/WEzyQisFoDnAhRuni06uHAe4/BCdVmYGWM1ksxvvFeiUQ6DxePjAoiUfS2ZU9ZNtexeD1XvKuDaPc+am9Q==}
+  /@rslint/native-linux-arm64-musl@0.11.2:
+    resolution: {integrity: sha512-gE0e/2i9EBZSHsvmJbebISGhOtfBa+RcfCVjcYT3e2EBwmgUQKTW0DK4FPWcK0KE19/171cLg5xxk7q40yP1nQ==}
     cpu: [arm64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rslint/native-linux-x64-gnu@0.10.1:
-    resolution: {integrity: sha512-LQZUoja2TiSGdaR5wkA1f5I/9qmR1CsCmKQ/wYltZaw4tWpUnXEODpCAJQzhRoSF97WvwCx699L64GluUOuvUA==}
+  /@rslint/native-linux-x64-gnu@0.11.2:
+    resolution: {integrity: sha512-eZMUZ5fTKcV+ZAdnsHPGcuVvHY+SRY2l8v8x9S2i/YmNva7K7OQTL5FwxH22fR4TK/leI20WjWpQvFT5mHh6mw==}
     cpu: [x64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rslint/native-linux-x64-musl@0.10.1:
-    resolution: {integrity: sha512-faiqT2m0Nb7E2leN2jlPc0bkDlkCI23RWrqvHpml1payexxvrG5foAnpqWeAIGPJRe4clVWBATRcl3Wy6HdTjQ==}
+  /@rslint/native-linux-x64-musl@0.11.2:
+    resolution: {integrity: sha512-utoNyX6HD6lx6EPGqXwXOXBhtruH1Ave432ayVtWfcL6ZViNpCsTXbB3Mj9axF9N0RTwyTKqH2zKbMGhhwrMmA==}
     cpu: [x64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rslint/native-win32-arm64-msvc@0.10.1:
-    resolution: {integrity: sha512-UDMuui+xsGBCTCt8lp343RDSgMCONg0HZvcjmNQMKeNlYVsG+MblT/1q6c1bFSn3kGH6bWDoEK4w0NLI9SaGBw==}
+  /@rslint/native-win32-arm64-msvc@0.11.2:
+    resolution: {integrity: sha512-6F7oSUrr9OIm7DItZgKEC2YBWfzMHtECGISUjwGBPaZ1SykuCsoWjghlnfCHLn8jkZk4SjddlX0IfFQoAflrqA==}
     cpu: [arm64]
     os: [win32]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rslint/native-win32-x64-msvc@0.10.1:
-    resolution: {integrity: sha512-uuce1j61iYSkgyacFbCl16/q/26uvp1e/mW+IduullZaXBM3e9vnlns188DWQP9xGPntTiNC8tPZM+8cKVSQeA==}
+  /@rslint/native-win32-x64-msvc@0.11.2:
+    resolution: {integrity: sha512-yl6vEv0QfJHVVn51kA1wmRzT/lJe4TH8zid8Yq+tCQ2lkLpq0h3TZwvomH4P+AjAloYS3iidqCm4eBgjw7Zyiw==}
     cpu: [x64]
     os: [win32]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rspack/binding-darwin-arm64@2.3.2:
-    resolution: {integrity: sha512-6ouAc7766psf4i7E1jk4oE99GhHBYh3JwJhHkmortSig9dJzonPM7VIhP7yHdclw7iKNNrC+XMIw9HtcVTLxnw==}
+  /@rspack/binding-darwin-arm64@2.3.7:
+    resolution: {integrity: sha512-Xr9mO9ZYPOXXBvpBAxguJbtpCfdG28LOviejGN6ocyB4I8xDcxvaw84m9vY1I3LFqx+tT+CdmF5UQ0HBFDUyJg==}
     cpu: [arm64]
     os: [darwin]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rspack/binding-darwin-x64@2.3.2:
-    resolution: {integrity: sha512-C9dhmWDeuuXjmSos2hJ2OBOcafGLxB5HKbW9JprVcd0ZIBx3KSv2Wr4/BsQE1Gxx0JSTRYeeBs0Wpmqi2p24BQ==}
+  /@rspack/binding-darwin-arm64@2.4.0:
+    resolution: {integrity: sha512-pMGf1BenqC8cnyuobjOoqTAY68gC13sO16iFeawbRJQZo6g3By9AcZXN54LxWQHWD6gFkbeXyfGyoI4yq6N/bg==}
+    cpu: [arm64]
+    os: [darwin]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@rspack/binding-darwin-x64@2.3.7:
+    resolution: {integrity: sha512-qYvKOfAFBUWCJDGvJXWA58+WZXY0Aw+0vLpU7CIvL4+CGJnrLNNZ1j6llTDJp1OmRvA8Nb8XI+h2iIeM3dLy1Q==}
     cpu: [x64]
     os: [darwin]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rspack/binding-linux-arm64-gnu@2.3.2:
-    resolution: {integrity: sha512-+W67rrYxpKv+7Owe3Yi+GNHmvipCVJ+BxJuGi6VBL6R9Y4MP4ur/U2xxULE3Fe29hUrsq5xaiXAFAssocI63AA==}
+  /@rspack/binding-darwin-x64@2.4.0:
+    resolution: {integrity: sha512-FYxj2qoiFwFWClxT1KAjvbz4ihAixjGSmUlhF1PBqav6ntyk8YdEPosgxel8QiOK7m4cEH/GbFCWQgbfhuIvxQ==}
+    cpu: [x64]
+    os: [darwin]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@rspack/binding-linux-arm64-gnu@2.3.7:
+    resolution: {integrity: sha512-O77j/y+6OqWb6efrZPNsLkH/xXqH6vhLzj0reQWz2B0rXwrOOTD9/ssnnxpjsMkObRHOVV1+zeFt4bTu8d63jw==}
     cpu: [arm64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rspack/binding-linux-arm64-musl@2.3.2:
-    resolution: {integrity: sha512-A1c3WMnAGVCUyKvqded3bUf4WWnAU4qKWJXoU2AtTa9KSfURbi2svn3hFk5PT9M/QVDwHEGkz29TgfX2FSc/zw==}
+  /@rspack/binding-linux-arm64-gnu@2.4.0:
+    resolution: {integrity: sha512-oPRkdVWsAmWi4yvQwjza9tW1rPtawXFFEpdO4uVCo+0UhGxkh2Dg5sDgS+UlAHjBIBtJI0J/AmOELywlntZUGQ==}
     cpu: [arm64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rspack/binding-linux-ppc64-gnu@2.3.2:
-    resolution: {integrity: sha512-p+m1JbiKUN0l2Q0I2ielf+spuVv4OKW0dEJUZ6Pxm/KbFEENptAdwOvjrAmUwFFAiNJN6phEDY6/PAcP+DkmIQ==}
+  /@rspack/binding-linux-arm64-musl@2.3.7:
+    resolution: {integrity: sha512-eOzdf7gws4HeY728CG/cZ3/1TApGPMJJqDAKVjFnJe9vumT3v1r8viZPSBJzlF9CCIdxJGLJUZzqGvAJkhOuFA==}
+    cpu: [arm64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@rspack/binding-linux-arm64-musl@2.4.0:
+    resolution: {integrity: sha512-O2UUz0PbnJfRGzxnMsB4EEUDkYaewUUkPLsunhHFToyWP6FzQNMAbk3ZZgjx13dVA73Qg094dXl7o4zsfvLoiw==}
+    cpu: [arm64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@rspack/binding-linux-ppc64-gnu@2.3.7:
+    resolution: {integrity: sha512-O7rWmhU45AegzRJX6R6y3V3tt2BxUx+465pZk3VAO4Rz+6+u9UfXFXFFuUPggi2lxXU6tmP/vZYr3BMEFkGlGQ==}
     cpu: [ppc64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rspack/binding-linux-riscv64-gnu@2.3.2:
-    resolution: {integrity: sha512-3aPE11BZ0GxJfaAXS6OjpgUpUE2twRRPR+Lx5YfSMVcLw/m74m4U4bE8q39TsR4+LbaKSn7fhZ7xK06yA1o+kg==}
+  /@rspack/binding-linux-ppc64-gnu@2.4.0:
+    resolution: {integrity: sha512-jhglt47SwC46Yn4gpxRHGQzTGQJF8Lb49ESe0ejR3BtEecNfDZhKBG4ZIFbjE1yuZx2dEhCqeSrsJ/gi/+DQ2Q==}
+    cpu: [ppc64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@rspack/binding-linux-riscv64-gnu@2.3.7:
+    resolution: {integrity: sha512-7IO/QPr9i13ZAu7AQe2UYA3KTosi34UB2IU/+wioX70VwM8LwJz1PCNH/mX3BjHSZ1OILSTu2sbMajt7+v92zQ==}
     cpu: [riscv64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rspack/binding-linux-riscv64-musl@2.3.2:
-    resolution: {integrity: sha512-mFRYh2zIuNmaTPIsgXMpZP1NYhysyDEsmheiG/Zr5XE1nQEMj/otxrGl3pj5EFuab4GnwWlBo5M8F0ppvsizYw==}
+  /@rspack/binding-linux-riscv64-gnu@2.4.0:
+    resolution: {integrity: sha512-XsE3MHGOfn1B2MRmOQJvepJMksdGWEXcjfMvgb8UaqzItxMQVQNfPyCuuoaFd2YhMhbEu0uDOSsErnYlrEPE0w==}
     cpu: [riscv64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rspack/binding-linux-s390x-gnu@2.3.2:
-    resolution: {integrity: sha512-c6aamcvr9vFdccsOX4cPecG1G06aZxsmMWKzQRkcvbrNYR+RwNTGa5iM13KkopktCZgZX7MJo1UNYEN+UK3JHw==}
+  /@rspack/binding-linux-riscv64-musl@2.3.7:
+    resolution: {integrity: sha512-imAdb2fymmdo028HPYBZ8Oea3x8uqmPVn7Qsv5DVxz+JaXfBDG6Q7AjVkYVAHnKS3Km4eG4SvJw2i4SVB+6/WQ==}
+    cpu: [riscv64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@rspack/binding-linux-riscv64-musl@2.4.0:
+    resolution: {integrity: sha512-RyWXtKXT5n9MyJeyv7F8UdOlG5/pC8zbAk0ZnlT60JFPN9xVbUXOsP+QZRZPzkNv8VVi6nApcyX6hvGpDFAREg==}
+    cpu: [riscv64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@rspack/binding-linux-s390x-gnu@2.3.7:
+    resolution: {integrity: sha512-nPCRRAfldULgZqMIcCoXUt5ZpEJ5mXSBotz2hUzlnOP8PRbaL/8L7w1uaC1MyeadC8OgKPy6TcKqqCPJFE1aPQ==}
     cpu: [s390x]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rspack/binding-linux-x64-gnu@2.3.2:
-    resolution: {integrity: sha512-l/WCW3RSfJn5eAcWciqZGazhLIj1d8KjfzTAic8XwDFj5JlVwT5i2BhrOSf9b42WNrKrxtsRPFw9UoCKAunDzg==}
+  /@rspack/binding-linux-s390x-gnu@2.4.0:
+    resolution: {integrity: sha512-UxmBr1vxmSYVYl4WeaPJgxQfSgOkPLvC7E4n2LfD7KxzdzsEoiaOIot6twnMrZuRXZCK/Y7YJV7v4dnaF/SrRg==}
+    cpu: [s390x]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@rspack/binding-linux-x64-gnu@2.3.7:
+    resolution: {integrity: sha512-ehPKsAY6AbnYYB/yk9nJKBZG8YfKW+1oURtyuYjNS3/kcZXA41eEzVEZ0sSkYQlfZa5iQm2BRhMAasQX4nHWQA==}
     cpu: [x64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rspack/binding-linux-x64-musl@2.3.2:
-    resolution: {integrity: sha512-iHPYQWl6pwlzn1NNNvC+ag42uoAoQs0iPP1OEmBIYT2unXpWHnGhr4t8+uN7epD2fNYZ8HZQw1lPAgB6z7LNgA==}
+  /@rspack/binding-linux-x64-gnu@2.4.0:
+    resolution: {integrity: sha512-ymhQSqxAx8nldQr+ML1ue3vcQPLUGKzEaNRcvMZ2eYsRCMvBAl15KwDPSerLQitAFWNBp2B+UhaO/3wVCPRmLg==}
     cpu: [x64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rspack/binding-wasm32-wasi@2.3.2:
-    resolution: {integrity: sha512-es9ts6uw29/JNd5lZcb5bviCZYgUf1W6TAnbZB1HQjJvh7+DPYtD+27tLKzpSjlkqkPfIWyzNnR4aM9NZWoFrA==}
+  /@rspack/binding-linux-x64-musl@2.3.7:
+    resolution: {integrity: sha512-jya34up8kTufU7zvZEZB8ouf8QcCXYpNJpBJcoKI/maNQ3lYI//hPL9tI1/XqA85CDbhCRF+Oq3namiIhAYKrw==}
+    cpu: [x64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@rspack/binding-linux-x64-musl@2.4.0:
+    resolution: {integrity: sha512-LbEH/Rg8mSwOOgVS532yTFPWs+Ks5YxUdzayQlKjHSKHLBgrvGkKpQ9Wj+6GM1uCHNf/3wLzIix/zEeqQs1KfA==}
+    cpu: [x64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@rspack/binding-wasm32-wasi@2.3.7:
+    resolution: {integrity: sha512-7cnWrQqtl+qcYOJSx5Xkr9V0gKeuujFcTGlBbCxWen+KUD4Y3lAUY3aUxS7x1GT/kfsiptB/3ovF4e+pCFQHDw==}
     cpu: [wasm32]
     requiresBuild: true
     dependencies:
@@ -899,51 +914,105 @@ packages:
     dev: true
     optional: true
 
-  /@rspack/binding-win32-arm64-msvc@2.3.2:
-    resolution: {integrity: sha512-nAzwd0tslZF8vUeYYUWrxrulfB+ZInCT+jsUNq3AoH3D4fQRRq327omaxOD0ngtHtiiX/mwdmobNlLBHNgZ+RA==}
+  /@rspack/binding-wasm32-wasi@2.4.0:
+    resolution: {integrity: sha512-s5+3tcoeouHGZOl7WdV+nZT4jme72iaX/cMKvNDfhQkVCDOSw2Zo7hhPRN3aNWDDUHM5zz5+kJC4yAFzfMpjVw==}
+    cpu: [wasm32]
+    requiresBuild: true
+    dependencies:
+      '@emnapi/core': 2.0.0-beta.3
+      '@emnapi/runtime': 2.0.0-beta.3
+      '@napi-rs/wasm-runtime': 1.3.1(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+    dev: true
+    optional: true
+
+  /@rspack/binding-win32-arm64-msvc@2.3.7:
+    resolution: {integrity: sha512-kCZtLUQ0SiAAsvrWMWbS6RQk6VED1iMFHGc5XkvVg7nX6o3Ww7NNjiEIJqyg4W7ucgXhtRMcmqDjk2q8xe6ImA==}
     cpu: [arm64]
     os: [win32]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rspack/binding-win32-ia32-msvc@2.3.2:
-    resolution: {integrity: sha512-yihZFNqOHwZd0I/z3MphJy/l5iNvuYsG0Gv3VuuqIgxZX4yS2DokqpDaWf2DnrZxB3yGSBt+IqZWQg/qzITBoA==}
+  /@rspack/binding-win32-arm64-msvc@2.4.0:
+    resolution: {integrity: sha512-DRt5sf2Qe2CYfeZvfCck6lY5loS+OUKS92SwIrzASxwBcbNarnygPxw6Wqu+N164Qm4Ea+As2FFCO9GU4wh8Ag==}
+    cpu: [arm64]
+    os: [win32]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@rspack/binding-win32-ia32-msvc@2.3.7:
+    resolution: {integrity: sha512-P8/GVtYX8/JdGhIee8NroDyVdbCrb1bWfG3nPYt64CtDEbzwoqvX4RNJX6o+znMl0cFzF3MHkKkVp6nQhDzUgQ==}
     cpu: [ia32]
     os: [win32]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rspack/binding-win32-x64-msvc@2.3.2:
-    resolution: {integrity: sha512-I/aOF3eXODB+4zjiSSf5KXxQG4NeNoeyYOOmRyxQxdPU9/yjCSBKrKpcS6ZerK2DCYdl5V6+mwO50E25TvpVXg==}
+  /@rspack/binding-win32-ia32-msvc@2.4.0:
+    resolution: {integrity: sha512-2Jz8SAK8ulIbmWZVM0bBYcSudJhAhUI++weKxZGcf24ayGjyEdQ4ZMjY9RtSn/4e4li92W8+uN1sDmrC/zyt5g==}
+    cpu: [ia32]
+    os: [win32]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@rspack/binding-win32-x64-msvc@2.3.7:
+    resolution: {integrity: sha512-JFKxwuFAB4fwHUEw76tCtsqY5ZZDJaeN3viKQAvrYJSZ5jtVAW0Sq70VtOx1lzHVpkZQkp93vGIAdnn2cNHg8A==}
     cpu: [x64]
     os: [win32]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@rspack/binding@2.3.2:
-    resolution: {integrity: sha512-JlzyN4N6sRykZVwEFz3Kb8IsrTg8mlbNd/AqVmVyqr35Pg7OvxelTcYRL/Dpb2IMhmfpbzYbFigHyXS2CzibVQ==}
+  /@rspack/binding-win32-x64-msvc@2.4.0:
+    resolution: {integrity: sha512-0m0EQYr8xWo9HyRZFBw1EFBcgeSz6aoQBWLx5eGS31kg8bVtWVfxz39caXdSOyfJ+HgZWZyBg48hPQ92memFUw==}
+    cpu: [x64]
+    os: [win32]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@rspack/binding@2.3.7:
+    resolution: {integrity: sha512-lMHhmXZ56jQrnEw+Kp9HAJh10B93e+40faL+k6oVCzA8g1kqL/HpI1IzyAZBm8rXM3xXbVIlaDjafqmS9FB2vQ==}
     optionalDependencies:
-      '@rspack/binding-darwin-arm64': 2.3.2
-      '@rspack/binding-darwin-x64': 2.3.2
-      '@rspack/binding-linux-arm64-gnu': 2.3.2
-      '@rspack/binding-linux-arm64-musl': 2.3.2
-      '@rspack/binding-linux-ppc64-gnu': 2.3.2
-      '@rspack/binding-linux-riscv64-gnu': 2.3.2
-      '@rspack/binding-linux-riscv64-musl': 2.3.2
-      '@rspack/binding-linux-s390x-gnu': 2.3.2
-      '@rspack/binding-linux-x64-gnu': 2.3.2
-      '@rspack/binding-linux-x64-musl': 2.3.2
-      '@rspack/binding-wasm32-wasi': 2.3.2
-      '@rspack/binding-win32-arm64-msvc': 2.3.2
-      '@rspack/binding-win32-ia32-msvc': 2.3.2
-      '@rspack/binding-win32-x64-msvc': 2.3.2
+      '@rspack/binding-darwin-arm64': 2.3.7
+      '@rspack/binding-darwin-x64': 2.3.7
+      '@rspack/binding-linux-arm64-gnu': 2.3.7
+      '@rspack/binding-linux-arm64-musl': 2.3.7
+      '@rspack/binding-linux-ppc64-gnu': 2.3.7
+      '@rspack/binding-linux-riscv64-gnu': 2.3.7
+      '@rspack/binding-linux-riscv64-musl': 2.3.7
+      '@rspack/binding-linux-s390x-gnu': 2.3.7
+      '@rspack/binding-linux-x64-gnu': 2.3.7
+      '@rspack/binding-linux-x64-musl': 2.3.7
+      '@rspack/binding-wasm32-wasi': 2.3.7
+      '@rspack/binding-win32-arm64-msvc': 2.3.7
+      '@rspack/binding-win32-ia32-msvc': 2.3.7
+      '@rspack/binding-win32-x64-msvc': 2.3.7
     dev: true
 
-  /@rspack/core@2.3.2(@swc/helpers@0.5.24):
-    resolution: {integrity: sha512-1gnot46X+O6z1qtnMw7KAFSuNDTaybn+I5rc1o0czwmRu80wbXNTCtPRstwmeQOuUU6tp5gYFRTIPrFH1YUxaQ==}
+  /@rspack/binding@2.4.0:
+    resolution: {integrity: sha512-ZQVr9kOpMIdWMlsuleHhZtVD8xJelB+Kl+HQFexx199w9lwm9II39tP2NmqRV59WV07G7+u6XyHLvmM6435sGQ==}
+    optionalDependencies:
+      '@rspack/binding-darwin-arm64': 2.4.0
+      '@rspack/binding-darwin-x64': 2.4.0
+      '@rspack/binding-linux-arm64-gnu': 2.4.0
+      '@rspack/binding-linux-arm64-musl': 2.4.0
+      '@rspack/binding-linux-ppc64-gnu': 2.4.0
+      '@rspack/binding-linux-riscv64-gnu': 2.4.0
+      '@rspack/binding-linux-riscv64-musl': 2.4.0
+      '@rspack/binding-linux-s390x-gnu': 2.4.0
+      '@rspack/binding-linux-x64-gnu': 2.4.0
+      '@rspack/binding-linux-x64-musl': 2.4.0
+      '@rspack/binding-wasm32-wasi': 2.4.0
+      '@rspack/binding-win32-arm64-msvc': 2.4.0
+      '@rspack/binding-win32-ia32-msvc': 2.4.0
+      '@rspack/binding-win32-x64-msvc': 2.4.0
+    dev: true
+
+  /@rspack/core@2.3.7(@swc/helpers@0.5.24):
+    resolution: {integrity: sha512-x6t5d6jq3o3hlzwj9DDhogjxqAB63nygS/gAPtDsUN61JTHZHdkieDZQoCfTbxFwuKnfcLJb/oTqwY9P1bNUQQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@module-federation/runtime-tools': ^0.24.1 || ^2.0.0
@@ -954,12 +1023,28 @@ packages:
       '@swc/helpers':
         optional: true
     dependencies:
-      '@rspack/binding': 2.3.2
+      '@rspack/binding': 2.3.7
       '@swc/helpers': 0.5.24
     dev: true
 
-  /@rspack/plugin-react-refresh@2.0.2(react-refresh@0.19.0):
-    resolution: {integrity: sha512-dGNZiCxQxgAUI9sah7gd8u+O7OJZRCmqtEJNDOd8xW5RqcieC86F7p5qcShyw6onH5pKf57evpr2VjGbaFGkZg==}
+  /@rspack/core@2.4.0(@swc/helpers@0.5.24):
+    resolution: {integrity: sha512-hWaDgdIJpdKn5xnUE8V1x9YUbNQ4ihoy+FkJ+hz/LC8KXIcxHptyFsmKgjq1m6WVGdvCc/3qiatU0IBax7b6Kg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    peerDependencies:
+      '@module-federation/runtime-tools': ^0.24.1 || ^2.0.0
+      '@swc/helpers': ^0.5.23
+    peerDependenciesMeta:
+      '@module-federation/runtime-tools':
+        optional: true
+      '@swc/helpers':
+        optional: true
+    dependencies:
+      '@rspack/binding': 2.4.0
+      '@swc/helpers': 0.5.24
+    dev: true
+
+  /@rspack/plugin-react-refresh@2.0.4(react-refresh@0.19.0):
+    resolution: {integrity: sha512-YBr4Wdy0CKNVkvCXGd64QP5upiTU3TM5uSQIIGk4E+YHwmSE2IJnKdMG4/l1XTBU+YtXVGU9SO21f/ZP0mN5pQ==}
     peerDependencies:
       '@rspack/core': ^2.0.0
       react-refresh: '>=0.10.0 <1.0.0'
@@ -970,8 +1055,8 @@ packages:
       react-refresh: 0.19.0
     dev: true
 
-  /@rstackjs/cli-darwin-arm64@0.9.1:
-    resolution: {integrity: sha512-apUQklMrSR+2ytWI/ksWzSeJvgsOYs3/tphnGTZrUrMhbrv4OLA4dmKNuS+2VLWRN3bTBDKVzFjxulzoigm73A==}
+  /@rstackjs/cli-darwin-arm64@0.10.3:
+    resolution: {integrity: sha512-pfpTNMssMFKC4hDVgzTelJiIEjEsOtqFN/DL0HdPCcgH0hB2O+ZMKLD1SLxXwmDd2dYN2aOc25ImCCE/qPMjyA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [darwin]
@@ -979,8 +1064,8 @@ packages:
     dev: true
     optional: true
 
-  /@rstackjs/cli-darwin-x64@0.9.1:
-    resolution: {integrity: sha512-8c78HeNaCd6oAjpySsmHHqQEbWycfF/IdI/w7dZuk7rMjIZ2O15Tc7ka0P65CQpdCu9rKIPlnDOnu2gMxyQj8Q==}
+  /@rstackjs/cli-darwin-x64@0.10.3:
+    resolution: {integrity: sha512-ADDVDgwcmXVQfAYYYVpRNYmZ9VZGrSWsTndKlc2nFc2SbfzOCvaT8MfELYbwZflYnlMvh+GZ4p1xEnAAbHBUEQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [darwin]
@@ -988,8 +1073,8 @@ packages:
     dev: true
     optional: true
 
-  /@rstackjs/cli-linux-arm64-gnu@0.9.1:
-    resolution: {integrity: sha512-ZLfSJy4fQxz5O1ISV1052gX5AEVOpQwvzukxQYBzOCc2e3PIzO65/kOEeP+6XXIspWXa70ONFbl5rhi+mACrWQ==}
+  /@rstackjs/cli-linux-arm64-gnu@0.10.3:
+    resolution: {integrity: sha512-nrheZeNHtfF4YoR552VusR3sHpTb9mkp+wdaY6c/N7iOcmWUrZLNHHH4TIXmcHbZAeNOswfmgOo0mjuqFpo64A==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
@@ -997,8 +1082,8 @@ packages:
     dev: true
     optional: true
 
-  /@rstackjs/cli-linux-arm64-musl@0.9.1:
-    resolution: {integrity: sha512-F2M4z4IOG5kE7vqXuy5PPpEYu1NqKKrJ1ndn88xqEKy6nIDv1NKnArm/K2sUlkUXSAruE2iy/zKn/Yibrw4h7A==}
+  /@rstackjs/cli-linux-arm64-musl@0.10.3:
+    resolution: {integrity: sha512-blVIRVHjB1heq+yWEp5cJEecLZjxy/D/xnUwOAChh8sYyT55a27iDQNadEdVcUAaWNCc8GXecs8S9FL3xUkFRQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
@@ -1006,8 +1091,8 @@ packages:
     dev: true
     optional: true
 
-  /@rstackjs/cli-linux-ppc64-gnu@0.9.1:
-    resolution: {integrity: sha512-Hmn4tP3rhlEbdU0/7wwyq+Ygh0BAV23wPl/0SDpwO2Uw0muXznOW4ZjOl/evah2tQkjuDhtQlXshDjr4qfwcKw==}
+  /@rstackjs/cli-linux-ppc64-gnu@0.10.3:
+    resolution: {integrity: sha512-N4cJr0RvNYU2iO8Wenn2tuziIPT6PgeCcI8lPpja8IZtyBJuuua/XheT+GSOzDNKC5cvzFBpY7b0bYaeSclhig==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ppc64]
     os: [linux]
@@ -1015,8 +1100,8 @@ packages:
     dev: true
     optional: true
 
-  /@rstackjs/cli-linux-riscv64-gnu@0.9.1:
-    resolution: {integrity: sha512-STM+tnpGjhNWKysahPBkEoK5LzoOYYEQysOU1pmRHjaaC1/MZ/VoO5dIFcMHe+Bo68roqXBdVpcdZGHgJ8l11A==}
+  /@rstackjs/cli-linux-riscv64-gnu@0.10.3:
+    resolution: {integrity: sha512-tZbe/lOdE17OZejWOD6lioDG70rT5G5tqHCwe+0GA9M/0yQz3ofDmAxr9j6G4cMPPbvPG+FxkLFrJRGHUsAkwQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [riscv64]
     os: [linux]
@@ -1024,8 +1109,8 @@ packages:
     dev: true
     optional: true
 
-  /@rstackjs/cli-linux-riscv64-musl@0.9.1:
-    resolution: {integrity: sha512-R+D4E8Ygpt9XGcQIgZenr36ztcKWjHj93Gd9/+h3HfttX98GSeAiFqHOcMMksy+A4euO40nvIfYgQteFyyt/1w==}
+  /@rstackjs/cli-linux-riscv64-musl@0.10.3:
+    resolution: {integrity: sha512-SjJRbLDt6kMYI4+UmZR98+y/O9hxph9K8bnTEJYMpDI2KZ5ynPG1B+7Me7D0B63V8I7GfS1aF4TcIDdUoIrbwQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [riscv64]
     os: [linux]
@@ -1033,8 +1118,8 @@ packages:
     dev: true
     optional: true
 
-  /@rstackjs/cli-linux-s390x-gnu@0.9.1:
-    resolution: {integrity: sha512-edqVfJsfq7yMkCZh1rOFaD9Lxvx1o05X6WRPfJcWODgiM4uKv9izjexD8lwGyl3aSbkZGbWqb+4sjRIU41ydtg==}
+  /@rstackjs/cli-linux-s390x-gnu@0.10.3:
+    resolution: {integrity: sha512-JngQjb1rbQp9QVJxkhQc36YVXTg4+5ryciNzhtCxHAZXivdlC0XeSBknhVGU+4JMT2d4QIAcv0md9FKRYwTo+Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [s390x]
     os: [linux]
@@ -1042,8 +1127,8 @@ packages:
     dev: true
     optional: true
 
-  /@rstackjs/cli-linux-x64-gnu@0.9.1:
-    resolution: {integrity: sha512-G6yo7BUknv+UZVN4bq4ShYGNPnYnWaI3ivuTvPtGQ8REmR789Gmye1zTpOvoOeizfkiXTj+NCG9kPC5T1ubNag==}
+  /@rstackjs/cli-linux-x64-gnu@0.10.3:
+    resolution: {integrity: sha512-gXYhBG2gXDmF8/TYi1vtxt9HYmXUwuCBmbe4YIdXE2DMiRA/KZ7HaOlK3UzlFrv9gkLscYdAYCn+Zi+cRy4w2g==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
@@ -1051,8 +1136,8 @@ packages:
     dev: true
     optional: true
 
-  /@rstackjs/cli-linux-x64-musl@0.9.1:
-    resolution: {integrity: sha512-mDaeYuIoCwu5XfrOGxJLCTPKv/rphpXENPQ06mO4YNbv4n7yi69/QKerQWppfq8Ht6b2QenNVrxxBF/oVdKTGQ==}
+  /@rstackjs/cli-linux-x64-musl@0.10.3:
+    resolution: {integrity: sha512-Kz8N2ll/z5aNebpOEakdFOFpvYgtgQGzr4HRnZcYZSYxZc/Lyi/WtY2ZFVndw2dzr9FghI0FYQ3n9lAR5BH+6Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
@@ -1060,8 +1145,8 @@ packages:
     dev: true
     optional: true
 
-  /@rstackjs/cli-win32-arm64-msvc@0.9.1:
-    resolution: {integrity: sha512-Gu8WGdAkU8LoYUnReZWtLImAbwc/AqVrVwzOfYM4CBrUY02dbhAP7ANqPTmY0w5Ix3iVmzF5oZl/Rer4Gbwz5w==}
+  /@rstackjs/cli-win32-arm64-msvc@0.10.3:
+    resolution: {integrity: sha512-KeqIu3luWEm1WSIgb+qN3398Ry1Hd5GMU8FabOyKi/DH41MpNRy10eSShuKrliBa4IJrHb/sQoGC+1lutmIudw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [win32]
@@ -1069,8 +1154,8 @@ packages:
     dev: true
     optional: true
 
-  /@rstackjs/cli-win32-ia32-msvc@0.9.1:
-    resolution: {integrity: sha512-mZOmVsD3YapVws205CZ8b5WWw//B5P1MYKntyVQlYbY9YCAvyhxjacYFhAsxoT6Faz9+W5zl8NOkHLWqD5BRVw==}
+  /@rstackjs/cli-win32-ia32-msvc@0.10.3:
+    resolution: {integrity: sha512-707EALbqumvphYYa2NhCU+yN40GZJt6hUV1axRQO7FU7/OHwTvDRxMdV/ugeXSzVoESgY8RdG4j11abs/vEh2g==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ia32]
     os: [win32]
@@ -1078,8 +1163,8 @@ packages:
     dev: true
     optional: true
 
-  /@rstackjs/cli-win32-x64-msvc@0.9.1:
-    resolution: {integrity: sha512-K3uome+Om1363SdLS8AyId2lzEdbvywNoRnfslgxQnrZvecTk+r0vL7gKE69t8LrC3ttXukAjJTJa/yIVXsTJQ==}
+  /@rstackjs/cli-win32-x64-msvc@0.10.3:
+    resolution: {integrity: sha512-M5N77iVxGuSOMqD++64ik7yXptwMA6H3O5pwUDiXSB/D+RNIzalVeV05LZefEND0neGF6yvqE76crFcn8+76kg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [win32]
@@ -1087,12 +1172,12 @@ packages:
     dev: true
     optional: true
 
-  /@rstest/core@0.12.6:
-    resolution: {integrity: sha512-pOOij4Gj7h9fOJiRhcQ7zmVK+l3wSINpocwlsgq34ri60UOl9FACf5qyu7LMS2A3P4feqPdKmwS7QAT3vPk5ww==}
+  /@rstest/core@1.0.0-rc.1:
+    resolution: {integrity: sha512-D6QODKW+RX44d2sxio/hqhLn7iZn5PNqeQZp8EFevpO9rP1e8AvYtY/auSYGque8yLSHxkYTIvzuLztIlyBNZQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
-      happy-dom: ^20.8.3
+      happy-dom: '>=20.0.0'
       jsdom: '>=15.0.0'
     peerDependenciesMeta:
       happy-dom:
@@ -1100,7 +1185,7 @@ packages:
       jsdom:
         optional: true
     dependencies:
-      '@rsbuild/core': 2.3.2
+      '@rsbuild/core': 2.4.0
       '@types/chai': 5.2.3
       cjs-module-lexer: 2.3.0
     transitivePeerDependencies:
@@ -1108,144 +1193,292 @@ packages:
       - core-js
     dev: true
 
-  /@swc-next/decoder@0.6.1:
-    resolution: {integrity: sha512-ut8hg4qHuTuwGev9ILvjPvoCfAo5ij0MqfM/S8rNfFA3fnnV/itm6lhG/eTOd8SDE5ej1pWKZfe2YZ4KI6mxuA==}
-    dependencies:
-      '@swc-next/types': 0.6.1
-    dev: true
-
-  /@swc-next/parser-binding-darwin-arm64@0.6.1:
-    resolution: {integrity: sha512-sb7LBew7L7DBe8AYkvXeaSdyixb+y5KdwfQKbFH/lAFbWtt+ft72LE+Fpb8OKLOHhvgBZsMfKgyoKrGaf6aIXQ==}
+  /@swc-next/parser-binding-darwin-arm64@0.11.0:
+    resolution: {integrity: sha512-XyALqQW/iPWWDW3+kJFkQ2f6c6Sf551frazFWgPNywxwUoUXQb+WzjXj5ckL9DWmykd1Y0gR0AC5dCcdB3V3Sw==}
     cpu: [arm64]
     os: [darwin]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@swc-next/parser-binding-darwin-x64@0.6.1:
-    resolution: {integrity: sha512-nja2/sy/+1h3zbPW9kMMXlcabn3O72g0kMOcjFWJ3zhk4YqFCKEoh9h6hslOZ/S+giUtgvP8G5kVKJTI27I5Mw==}
+  /@swc-next/parser-binding-darwin-arm64@0.12.0:
+    resolution: {integrity: sha512-rDqSLNVdoQY78R5gBFHkZCAs7769w1erkT5KD7foXgS6UpG4w1cl+QU/zOobWXbgT3B4BYxME8zdmIyxhhonWQ==}
+    cpu: [arm64]
+    os: [darwin]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser-binding-darwin-x64@0.11.0:
+    resolution: {integrity: sha512-CvSt+rM9wx8Nuuwevrdz+Juw01aaUy2oQdFUE24FQQoUc8tCvP4qvpGyguuGbXf62m2IStjfn6Yt7HSvYgxkHw==}
     cpu: [x64]
     os: [darwin]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@swc-next/parser-binding-linux-arm64-gnu@0.6.1:
-    resolution: {integrity: sha512-PPDmZWQby4E5ks4X9KM/tQqwFIUx0yU6OXnY0Lj4M28l9+3Gxfv+wcxuhGO3jzAZq+xHSdKQU6B1VDuauiZ4Nw==}
+  /@swc-next/parser-binding-darwin-x64@0.12.0:
+    resolution: {integrity: sha512-Nyp6anq2hSt2QCui2tTqWz/SDNaXeMnFAwjXaCjLzTDowOLH7/M1xYhWEd7XR/vzY5XB/dyLIwYIe4tNVoIDDw==}
+    cpu: [x64]
+    os: [darwin]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser-binding-linux-arm-gnueabihf@0.11.0:
+    resolution: {integrity: sha512-j1abcAgMbuTSIpiSvYrBzw23GPDAG617vEH2RPTYQLodYtDwI9phKqBAYsAkPpFcblpp4K6fesbthSRM8WCVlA==}
+    cpu: [arm]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser-binding-linux-arm-gnueabihf@0.12.0:
+    resolution: {integrity: sha512-bEKLkap7PS+N10KUZsRcGatLf8oQ/4qcWlEGSQbvx0ZGsYWkJuoADust9ryyff48g6FnOFbBs7mMmHa7vShUXg==}
+    cpu: [arm]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser-binding-linux-arm64-gnu@0.11.0:
+    resolution: {integrity: sha512-6XCIgRSfGLXH/krb0KPGvH3YVFoLiAlEo07LGp81hYzw6hAR2/uohlyamTYIGnso1xVe8UV7c+0GJaBzIVULuw==}
     cpu: [arm64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@swc-next/parser-binding-linux-arm64-musl@0.6.1:
-    resolution: {integrity: sha512-1vRKnFcO2HMAy+xKNZ62nAakuzdCQ9Ch+biRh1EdQCPlyMvGQZ56njvuzMJxoChT32jvlKYEYccjZVChfWuiXw==}
+  /@swc-next/parser-binding-linux-arm64-gnu@0.12.0:
+    resolution: {integrity: sha512-V/d62H9Vwi9io7VzzCpCWjjPidlM0ys6yg9LB+Irs+y5GL9+umJDKDJgNqSNUgikNlxEy0efg8l5KAxYYuOPIg==}
     cpu: [arm64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@swc-next/parser-binding-linux-ppc64-gnu@0.6.1:
-    resolution: {integrity: sha512-KkSW0RLMsGpYJc6CDsfPVtOVl4IIk2lT8L9+Kl73R0Xa5Zow+itqYCYkQBwBrbGEFzSLbHqFOSYMaQvxuYaYzw==}
+  /@swc-next/parser-binding-linux-arm64-musl@0.11.0:
+    resolution: {integrity: sha512-BaSk2F+RVJlNOil3YR6mI+6ftIvS/hgjRoqnYkD1iJcU1yw3wj3aLSZaPg5GzdI3UbSvPL7sj6gkO5XX4xzFYw==}
+    cpu: [arm64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser-binding-linux-arm64-musl@0.12.0:
+    resolution: {integrity: sha512-RbzmEtZwFQHeFFbsZuai2dCR96MZw5+70RZTe/oPhFh/8kjm+u4AU0LonLvq/JEL69vIA45d++DcfOfqljKujA==}
+    cpu: [arm64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser-binding-linux-ppc64-gnu@0.11.0:
+    resolution: {integrity: sha512-OAvi5hzVPv7w6KLIu0UVzRrE+xyvzJfsoZuZJWjN6ES4WFa/UiXry0BnxiqnHXZwWkJYkWIcPCEH1oFqP3XBYQ==}
     cpu: [ppc64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@swc-next/parser-binding-linux-riscv64-gnu@0.6.1:
-    resolution: {integrity: sha512-L7n9r1VJrUnkHxDI+ARIBtABgLBaJxgbh7YjnilcjZIiL9ipQpDGEePeSKzq+wb/50DrSEaDNEXvsCzw/osgBA==}
+  /@swc-next/parser-binding-linux-ppc64-gnu@0.12.0:
+    resolution: {integrity: sha512-74jswxEyUGyPYpKjSnU24TnAluYhokICJhzUkvUFX32y6lCOTUX6wS0iBsOVmUc0cz1/SFmyG6yMa+PC9iA7lg==}
+    cpu: [ppc64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser-binding-linux-riscv64-gnu@0.11.0:
+    resolution: {integrity: sha512-SoVCDiiNADEXOZTwglhwzLnqnUM6viZ34f6KfHv3I6P5dTXRwJI8hifcvrYw+NHcDwVlChQSsl2fSt6HwEWqQA==}
     cpu: [riscv64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@swc-next/parser-binding-linux-riscv64-musl@0.6.1:
-    resolution: {integrity: sha512-YfNeKuHb0e317IVgF1+6aI5jTS24NRzM8lP+gUiDwNtNM0je9cOxDvmqzvnklA262QD7bkYrTQuh4lyrF8qQaA==}
+  /@swc-next/parser-binding-linux-riscv64-gnu@0.12.0:
+    resolution: {integrity: sha512-CtFZxDRqIgBgydD1kvYkEvM6Ot+OI2JS+3urYKfU3NvHcdwZoEs5iZkJ9Bh8h+Z6c8vbv9qPry5sX2BLz/nDOw==}
     cpu: [riscv64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@swc-next/parser-binding-linux-s390x-gnu@0.6.1:
-    resolution: {integrity: sha512-9qcEiA0Ew5coBWc1n3CoT+V34VSAfZbi2cza6uI0W8g1KuBgvFYbBwuui+lrjnsQCq7rhs13mGiGilOG0embDQ==}
+  /@swc-next/parser-binding-linux-riscv64-musl@0.11.0:
+    resolution: {integrity: sha512-GtrjqTloRnEXNHKkGwOSnUxHFt2qSo9ogH5YZVz3MiaOz8kn9YTdDZq0mg7IXjzLy9cZtlPrr1sLycZqMv7Dbg==}
+    cpu: [riscv64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser-binding-linux-riscv64-musl@0.12.0:
+    resolution: {integrity: sha512-phvrH89yOoMKVMVznaJp2duS8daZqOyy1HLKi4Sge/aSLzaGZCe8bAh9PwAvl5JD0bcxweR9WHUU1OstDNbsCw==}
+    cpu: [riscv64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser-binding-linux-s390x-gnu@0.11.0:
+    resolution: {integrity: sha512-BHswv3H0N5bfAABpJIDs3SLeOc0kxFNybNhD/uzofQKKlHGUccdjA10aLnsjlAWBisnRHamKhMegSycmTBVx1w==}
     cpu: [s390x]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@swc-next/parser-binding-linux-x64-gnu@0.6.1:
-    resolution: {integrity: sha512-o7lmOFijF7CMjYcHxvE7yC1ypC3NnTDhhSIiH9V3nWFXfNKRLLq9AXiZyJ8JRHovUsG6VuFbWN9VQ9cw/9Ypqg==}
+  /@swc-next/parser-binding-linux-s390x-gnu@0.12.0:
+    resolution: {integrity: sha512-mopUsapa1hXPiBY3wmRUS0B8Qq+vXigoChbCqU30ty0w6M8z53WJ5AyWP3snxYPTnNfuFgbO0sXm48VoRzkQ6g==}
+    cpu: [s390x]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser-binding-linux-x64-gnu@0.11.0:
+    resolution: {integrity: sha512-qraM7+7Z5twrpQPtvVGPmezwHw2JawHawWN9NzWvp5TDIjer8Nk6iqE3dElWHihidUjrbhE0zd0pBnX/B57lXA==}
     cpu: [x64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@swc-next/parser-binding-linux-x64-musl@0.6.1:
-    resolution: {integrity: sha512-zkMl6tTwZtv3VG4QbZhLHDzT1/8udDpwe6B4BF7OBuEITV28bdXbQtajeJEtE3N4cyM8GiHjcbLvq90/i3WfuA==}
+  /@swc-next/parser-binding-linux-x64-gnu@0.12.0:
+    resolution: {integrity: sha512-waGVJt+Y46wFgUEhzduynXuh/DkJ4ys0uJTAGaIDE3oZ46On9xO6j6NHfz9BAqLZ8Tu5th0MtLb0TNiWPc5KYA==}
     cpu: [x64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@swc-next/parser-binding-win32-arm64-msvc@0.6.1:
-    resolution: {integrity: sha512-YhFLcbCUnLqxl0M+96eD13xNFnX7Il0HOKEnIyvR1rHHYlcYC9Z8mW5CxF4JrDc6W8eXHM78wOqpNR/H/CtB7A==}
+  /@swc-next/parser-binding-linux-x64-musl@0.11.0:
+    resolution: {integrity: sha512-0A24h7/onrx5/EumHkLd/ystq8oTXgP8PbhZCLf41k8H26SyLDV3zCvRRkHzDire0fpRIi3v/OH41kAmQGtgxw==}
+    cpu: [x64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser-binding-linux-x64-musl@0.12.0:
+    resolution: {integrity: sha512-t0Tawz/DWRFsdj6cYc9dcxqk7pEY7B+yR+NtIgfgIzePGoqDjbJEIAkWFFeQX9WMfItu1UrReFMDy2oWKoUdYg==}
+    cpu: [x64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser-binding-win32-arm64-msvc@0.11.0:
+    resolution: {integrity: sha512-PpbIc3QPcrwSMiWGrOM+bFPr9YzpxGR9SbD6ABtIvTgUeFH0ZlE0aIEVQ8h1RD5ynCAyojY1OIPb/DPRn5w8rQ==}
     cpu: [arm64]
     os: [win32]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@swc-next/parser-binding-win32-ia32-msvc@0.6.1:
-    resolution: {integrity: sha512-Qn1f3ZAyniOEy34Du2qhoyEEagJ7kUw8D0EpMahlDek3aflLN0F4SmpEIT0d3Sbbx6otiLTnWnDlqrTG6BlsDg==}
+  /@swc-next/parser-binding-win32-arm64-msvc@0.12.0:
+    resolution: {integrity: sha512-2Eb1NJURn9/TESVdqO/j4iqobjY8FMimrZ3Rv8zz0/PxRrJcrSqon6wBdAKtD4n2dQrA/phIRwsYQ3vVGmqmWA==}
+    cpu: [arm64]
+    os: [win32]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser-binding-win32-ia32-msvc@0.11.0:
+    resolution: {integrity: sha512-0eLyNQa/Jev/tWz3zH0S5drjV7dOSgfXsd1MJYz3lyB1l+vJLqDR6OG7RZX6gh3T+CEcRIBhTwY4fe9ntRvD8Q==}
     cpu: [ia32]
     os: [win32]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@swc-next/parser-binding-win32-x64-msvc@0.6.1:
-    resolution: {integrity: sha512-uehmz6Vp5DU77Afrj9glWrIXoh7hXBfhMxAF8WueKnEc04cfdCJxqwaVryFXGXWk5vsEGHSqNPEa9P3o5b+/1g==}
+  /@swc-next/parser-binding-win32-ia32-msvc@0.12.0:
+    resolution: {integrity: sha512-fYig8DQlYRcuElSeBXg5uDUqVXHOAmJ2MvS3awHmnxilSUnxB0XuUMJ2oWvDX6xHSDeeEHvqY256z9Mr++Xyvg==}
+    cpu: [ia32]
+    os: [win32]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser-binding-win32-x64-msvc@0.11.0:
+    resolution: {integrity: sha512-vOqhaRSUpxQf28827cEM8h9xJO6fucQDkStDfv/uP2hz+3W0EDUvlzhuKgoSeh6xjQxXxNBqtXimwaWLmz1gjw==}
     cpu: [x64]
     os: [win32]
     requiresBuild: true
     dev: true
     optional: true
 
-  /@swc-next/parser@0.6.1:
-    resolution: {integrity: sha512-NHIPhxup7Riq3oeEHTFtW/LXBP08jyX2n1o3iLt+hou8KCI0ED5IModKkth0GD30eG+8AXFL7+PPWAwCjjZYBw==}
+  /@swc-next/parser-binding-win32-x64-msvc@0.12.0:
+    resolution: {integrity: sha512-p6z3PKFLrJAwQ5PZVmWoQnynY8bp9e5j3QLmnnppNGKQ1WjUdJWxB9BPQnWZulbcjpGJOk9yHfZZSUyUUUg8EQ==}
+    cpu: [x64]
+    os: [win32]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /@swc-next/parser@0.11.0:
+    resolution: {integrity: sha512-oFs41QezarO6kguJlbEV46KyhjYF/sozguFA2hBA+O7X1itQ4CT5uDPsLRE+bNOW098h75SUrHajaljuMhh2NA==}
     peerDependencies:
-      '@swc-next/parser-binding-wasm': 0.6.1
+      '@swc-next/parser-wasm': 0.11.0
     peerDependenciesMeta:
-      '@swc-next/parser-binding-wasm':
+      '@swc-next/parser-wasm':
         optional: true
     dependencies:
-      '@swc-next/decoder': 0.6.1
-      '@swc-next/types': 0.6.1
+      '@swc-next/types': 0.11.0
     optionalDependencies:
-      '@swc-next/parser-binding-darwin-arm64': 0.6.1
-      '@swc-next/parser-binding-darwin-x64': 0.6.1
-      '@swc-next/parser-binding-linux-arm64-gnu': 0.6.1
-      '@swc-next/parser-binding-linux-arm64-musl': 0.6.1
-      '@swc-next/parser-binding-linux-ppc64-gnu': 0.6.1
-      '@swc-next/parser-binding-linux-riscv64-gnu': 0.6.1
-      '@swc-next/parser-binding-linux-riscv64-musl': 0.6.1
-      '@swc-next/parser-binding-linux-s390x-gnu': 0.6.1
-      '@swc-next/parser-binding-linux-x64-gnu': 0.6.1
-      '@swc-next/parser-binding-linux-x64-musl': 0.6.1
-      '@swc-next/parser-binding-win32-arm64-msvc': 0.6.1
-      '@swc-next/parser-binding-win32-ia32-msvc': 0.6.1
-      '@swc-next/parser-binding-win32-x64-msvc': 0.6.1
+      '@swc-next/parser-binding-darwin-arm64': 0.11.0
+      '@swc-next/parser-binding-darwin-x64': 0.11.0
+      '@swc-next/parser-binding-linux-arm-gnueabihf': 0.11.0
+      '@swc-next/parser-binding-linux-arm64-gnu': 0.11.0
+      '@swc-next/parser-binding-linux-arm64-musl': 0.11.0
+      '@swc-next/parser-binding-linux-ppc64-gnu': 0.11.0
+      '@swc-next/parser-binding-linux-riscv64-gnu': 0.11.0
+      '@swc-next/parser-binding-linux-riscv64-musl': 0.11.0
+      '@swc-next/parser-binding-linux-s390x-gnu': 0.11.0
+      '@swc-next/parser-binding-linux-x64-gnu': 0.11.0
+      '@swc-next/parser-binding-linux-x64-musl': 0.11.0
+      '@swc-next/parser-binding-win32-arm64-msvc': 0.11.0
+      '@swc-next/parser-binding-win32-ia32-msvc': 0.11.0
+      '@swc-next/parser-binding-win32-x64-msvc': 0.11.0
     dev: true
 
-  /@swc-next/types@0.6.1:
-    resolution: {integrity: sha512-yUlDn5xZYqIJvFWt/EG5Tap5opPForFo7hks36qYmicoZbR15PeVq1E6I1SXLcNwB6pjsXNjIqDfgQn0fVkUZA==}
+  /@swc-next/parser@0.12.0:
+    resolution: {integrity: sha512-fq5+RmDbjIshFVczYgTXk52y5tYdUfSUU2BsKuxetNIXva89fAOJpcWooOTldVdEGaqLyou74HnaQ+SYcK6xQA==}
+    peerDependencies:
+      '@swc-next/parser-wasm': 0.12.0
+    peerDependenciesMeta:
+      '@swc-next/parser-wasm':
+        optional: true
+    dependencies:
+      '@swc-next/types': 0.12.0
+    optionalDependencies:
+      '@swc-next/parser-binding-darwin-arm64': 0.12.0
+      '@swc-next/parser-binding-darwin-x64': 0.12.0
+      '@swc-next/parser-binding-linux-arm-gnueabihf': 0.12.0
+      '@swc-next/parser-binding-linux-arm64-gnu': 0.12.0
+      '@swc-next/parser-binding-linux-arm64-musl': 0.12.0
+      '@swc-next/parser-binding-linux-ppc64-gnu': 0.12.0
+      '@swc-next/parser-binding-linux-riscv64-gnu': 0.12.0
+      '@swc-next/parser-binding-linux-riscv64-musl': 0.12.0
+      '@swc-next/parser-binding-linux-s390x-gnu': 0.12.0
+      '@swc-next/parser-binding-linux-x64-gnu': 0.12.0
+      '@swc-next/parser-binding-linux-x64-musl': 0.12.0
+      '@swc-next/parser-binding-win32-arm64-msvc': 0.12.0
+      '@swc-next/parser-binding-win32-ia32-msvc': 0.12.0
+      '@swc-next/parser-binding-win32-x64-msvc': 0.12.0
+    dev: true
+
+  /@swc-next/types@0.11.0:
+    resolution: {integrity: sha512-d8CX3JUStY7bRnWiMWnfthgmVrTTGsSGPEC4MIUJoRvggugkOaaiNmvRVt6cF6Obp1qgWDtw9YbHM3r05h10pg==}
+    dev: true
+
+  /@swc-next/types@0.12.0:
+    resolution: {integrity: sha512-3B8HiVYjqwnu8cwGaB+S6CyhjpEsrMnxNsvzt8d15TUT+QJAzAqCb4S4kdRT/B5y3W8acVSPQH6RC1/IZQqDww==}
+    dev: true
+
+  /@swc-next/walker@0.12.0:
+    resolution: {integrity: sha512-qOkOKm1Rm8nGr/GavggKIFNtg3TpHgZQgDgzcKBL5QYUOrAw71e3dKdFpskphzM1Jif5y1BOco4w+tOAp5FFzQ==}
     dev: true
 
   /@swc/helpers@0.5.24:
@@ -1261,6 +1494,12 @@ packages:
     requiresBuild: true
     dependencies:
       tslib: 2.8.1
+    dev: true
+    optional: true
+
+  /@tybys/wasm-util@0.11.3:
+    resolution: {integrity: sha512-XH2aTATkLWMdOSvCl33Ntplqo75WQThGtsY1Qo7Fw7tMVh4HimC06fVYlZnErRZbBUNvmK5caxo3CZJxyHTsiQ==}
+    requiresBuild: true
     dev: true
     optional: true
 
@@ -1295,22 +1534,22 @@ packages:
       undici-types: 6.21.0
     dev: false
 
-  /@types/node@22.20.5:
-    resolution: {integrity: sha512-U2+DNr+wSjpsTS/wZGYHq7GcwfuSmKiKvoPvK22zwTlRhU91yOniN4qRR5KhIjvif7ysw/dz/hKmfDH0Ris4aA==}
+  /@types/node@22.20.8:
+    resolution: {integrity: sha512-HIbu2jGjtyPQptTmB/D/rtGXwdz5ZRxQ9AkMJCT/t7jNNg/+91X+pOBGV9/PC1Qt78QXrnptUfkssoDQyWgsAA==}
     dependencies:
       undici-types: 6.21.0
     dev: true
 
-  /@types/react-dom@19.3.0(@types/react@19.3.0):
+  /@types/react-dom@19.3.0(@types/react@19.3.4):
     resolution: {integrity: sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==}
     peerDependencies:
       '@types/react': ^19.3.0
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.4
     dev: true
 
-  /@types/react@19.3.0:
-    resolution: {integrity: sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg==}
+  /@types/react@19.3.4:
+    resolution: {integrity: sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==}
     dependencies:
       csstype: 3.2.3
 
@@ -1526,8 +1765,8 @@ packages:
       color-string: 1.9.1
     dev: false
 
-  /colorjs.io@0.5.2:
-    resolution: {integrity: sha512-twmVoizEW7ylZSN32OgKdXRmo1qg+wT5/6C3xu5b9QsWzSFAhHLn2xd8ro0diCsKfCj1RdaTP/nrcW+vAoQPIw==}
+  /colorjs.io@0.7.1:
+    resolution: {integrity: sha512-LY7OHnJZxHwT5UlzNa9bbhHHDbzB6yE5+3MIPwJEQKRvSCt/T4G7epsj+9j2BExUIIfXFIJGsIXUKdfrK9Q5tA==}
     dev: true
 
   /combined-stream@1.0.8:
@@ -2477,8 +2716,8 @@ packages:
     resolution: {integrity: sha512-sGkPx+VjMtmA6MX27oA4FBFELFCZZ4S4XqeGOXCv68tT+jb3vk/RyaKWP0PTKyWtmLSM0b+adUTEvbs1PEaH2w==}
     dev: false
 
-  /nanoid@3.3.12:
-    resolution: {integrity: sha512-ZB9RH/39qpq5Vu6Y+NmUaFhQR6pp+M2Xt76XBnEwDaGcVAqhlvxrl3B2bKS5D3NH3QR76v3aSrKaF/Kiy7lEtQ==}
+  /nanoid@3.3.20:
+    resolution: {integrity: sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==}
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
     hasBin: true
     dev: true
@@ -2612,17 +2851,17 @@ packages:
     dev: true
     optional: true
 
-  /postcss@8.5.15:
-    resolution: {integrity: sha512-FfR8sjd4em2T6fb3I2MwAJU7HWVMr9zba+enmQeeWFfCbm+UOC/0X4DS8XtpUTMwWMGbjKYP7xjfNekzyGmB3A==}
+  /postcss@8.5.35:
+    resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
     dependencies:
-      nanoid: 3.3.12
+      nanoid: 3.3.20
       picocolors: 1.1.1
-      source-map-js: 1.2.1
+      source-map-js: 1.3.0
     dev: true
 
-  /prettier@3.9.10:
-    resolution: {integrity: sha512-skGHTH1Yb9QvaTC4hWnRTzEYtCpApF0UMBPz+t/0ZPzP8ihefo/btKd+QA7pUE0fEwA1SbS/NmhyEcstdXOIdA==}
+  /prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
     dev: true
@@ -2677,7 +2916,7 @@ packages:
       scheduler: 0.28.0
     dev: false
 
-  /react-focus-lock@2.13.2(@types/react@19.3.0)(react@19.3.1):
+  /react-focus-lock@2.13.2(@types/react@19.3.4)(react@19.3.1):
     resolution: {integrity: sha512-T/7bsofxYqnod2xadvuwjGKHOoL5GH7/EIPI5UyEvaU/c2CcphvGI371opFtuY/SYdbMsNiuF4HsHQ50nA/TKQ==}
     peerDependencies:
       '@types/react': ^16.8.0 || ^17.0.0 || ^18.0.0
@@ -2687,13 +2926,13 @@ packages:
         optional: true
     dependencies:
       '@babel/runtime': 7.23.2
-      '@types/react': 19.3.0
+      '@types/react': 19.3.4
       focus-lock: 1.3.5
       prop-types: 15.8.1
       react: 19.3.1
       react-clientside-effect: 1.2.6(react@19.3.1)
-      use-callback-ref: 1.3.2(@types/react@19.3.0)(react@19.3.1)
-      use-sidecar: 1.1.2(@types/react@19.3.0)(react@19.3.1)
+      use-callback-ref: 1.3.2(@types/react@19.3.4)(react@19.3.1)
+      use-sidecar: 1.1.2(@types/react@19.3.4)(react@19.3.1)
     dev: false
 
   /react-is@16.13.1:
@@ -2709,8 +2948,8 @@ packages:
     engines: {node: '>=0.10.0'}
     dev: true
 
-  /react-router-dom@7.18.5(react-dom@19.3.1)(react@19.3.1):
-    resolution: {integrity: sha512-9HcfDMU6JJ/fp6gJZYGwNE6RknVGS4kBjH1HkNw959mCJi70TVwdipQWv2FEol9uGpi+SZTFtVpJPtEQfayeOw==}
+  /react-router-dom@7.18.8(@types/react@19.3.4)(react-dom@19.3.1)(react@19.3.1):
+    resolution: {integrity: sha512-tBoMzcF25ShzymD2MtGwU7DZ08PXebgwGbHXS2VZS13Y0Ghm0K0cKxire4/WFaPxcZlpNFJNpa4byabt6l1sAQ==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       react: '>=18'
@@ -2718,19 +2957,25 @@ packages:
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      react-router: 7.18.5(react-dom@19.3.1)(react@19.3.1)
+      react-router: 7.18.8(@types/react@19.3.4)(react-dom@19.3.1)(react@19.3.1)
+    transitivePeerDependencies:
+      - '@types/react'
     dev: false
 
-  /react-router@7.18.5(react-dom@19.3.1)(react@19.3.1):
-    resolution: {integrity: sha512-dTgvcXDOrLPrlLHrcZAqWveiK1hMSqN+rGAJzegP8HtmNkfRxOoshGWBNX3ZJ0cZjOHkRdlUJtaIhZMLLyGyPw==}
+  /react-router@7.18.8(@types/react@19.3.4)(react-dom@19.3.1)(react@19.3.1):
+    resolution: {integrity: sha512-LnPnMZTy6gMR7HWjFAC30coppvwdLOfLgjG0qCkagWg5lc6mwlZngf1UxIW4iONj/DM91q+uttSr4w298Jytsw==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
+      '@types/react': '>=18'
       react: '>=18'
       react-dom: '>=18'
     peerDependenciesMeta:
+      '@types/react':
+        optional: true
       react-dom:
         optional: true
     dependencies:
+      '@types/react': 19.3.4
       cookie: 1.0.2
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -2819,8 +3064,8 @@ packages:
       source-map-support: 0.3.3
     dev: false
 
-  /rsbuild-plugin-dts@1.0.7(@rsbuild/core@2.3.2):
-    resolution: {integrity: sha512-r9+bGoY0EmOB5Jisxd7qFQNTTcMTtB0Ke0oDZDYEEAvrpzTCvjWH2UtsscUnOwyPeUauXR2fBME+Vny8aVD66w==}
+  /rsbuild-plugin-dts@1.1.5(@rsbuild/core@2.4.0):
+    resolution: {integrity: sha512-AagaL0bLqoKEil8mLy7XBXH8Yar4ewS/++4eAdIHthkUf5QIbjGD2fIFPFF+7upivqtYCc3adQXG6GB054B0dA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@microsoft/api-extractor': ^7
@@ -2832,12 +3077,15 @@ packages:
       typescript:
         optional: true
     dependencies:
-      '@ast-grep/napi': 0.51.1
-      '@rsbuild/core': 2.3.2
+      '@rsbuild/core': 2.4.0
+      '@swc-next/parser': 0.12.0
+      '@swc-next/walker': 0.12.0
+    transitivePeerDependencies:
+      - '@swc-next/parser-wasm'
     dev: true
 
-  /rstack@0.9.1:
-    resolution: {integrity: sha512-tfYEHlj4KMtei/qUT47y4q1joAhLfOgrUoKPR9pgJl2FERJZHt1IhjsnODuVfx5wcZMleScC47Cq6ZhwkvhStA==}
+  /rstack@0.10.3:
+    resolution: {integrity: sha512-GZRUFAA6pCprre3tbotggKVExsO3EHP8XmKtHRKhtDAbzDwDD9206DHUtW+mDihNI5ZeFAeJAdc8N5sqAlybyg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -2846,31 +3094,31 @@ packages:
       '@rspress/core':
         optional: true
     dependencies:
-      '@rsbuild/core': 2.3.2
-      '@rslib/core': 1.0.7
-      '@rslint/core': 0.10.1
-      '@rstest/core': 0.12.6
-      '@swc-next/parser': 0.6.1
-      prettier: 3.9.10
+      '@rsbuild/core': 2.3.10
+      '@rslib/core': 1.1.5
+      '@rslint/core': 0.11.2
+      '@rstest/core': 1.0.0-rc.1
+      '@swc-next/parser': 0.11.0
+      prettier: 3.10.3
       tinypool: 2.2.0
     optionalDependencies:
-      '@rstackjs/cli-darwin-arm64': 0.9.1
-      '@rstackjs/cli-darwin-x64': 0.9.1
-      '@rstackjs/cli-linux-arm64-gnu': 0.9.1
-      '@rstackjs/cli-linux-arm64-musl': 0.9.1
-      '@rstackjs/cli-linux-ppc64-gnu': 0.9.1
-      '@rstackjs/cli-linux-riscv64-gnu': 0.9.1
-      '@rstackjs/cli-linux-riscv64-musl': 0.9.1
-      '@rstackjs/cli-linux-s390x-gnu': 0.9.1
-      '@rstackjs/cli-linux-x64-gnu': 0.9.1
-      '@rstackjs/cli-linux-x64-musl': 0.9.1
-      '@rstackjs/cli-win32-arm64-msvc': 0.9.1
-      '@rstackjs/cli-win32-ia32-msvc': 0.9.1
-      '@rstackjs/cli-win32-x64-msvc': 0.9.1
+      '@rstackjs/cli-darwin-arm64': 0.10.3
+      '@rstackjs/cli-darwin-x64': 0.10.3
+      '@rstackjs/cli-linux-arm64-gnu': 0.10.3
+      '@rstackjs/cli-linux-arm64-musl': 0.10.3
+      '@rstackjs/cli-linux-ppc64-gnu': 0.10.3
+      '@rstackjs/cli-linux-riscv64-gnu': 0.10.3
+      '@rstackjs/cli-linux-riscv64-musl': 0.10.3
+      '@rstackjs/cli-linux-s390x-gnu': 0.10.3
+      '@rstackjs/cli-linux-x64-gnu': 0.10.3
+      '@rstackjs/cli-linux-x64-musl': 0.10.3
+      '@rstackjs/cli-win32-arm64-msvc': 0.10.3
+      '@rstackjs/cli-win32-ia32-msvc': 0.10.3
+      '@rstackjs/cli-win32-x64-msvc': 0.10.3
     transitivePeerDependencies:
       - '@microsoft/api-extractor'
       - '@module-federation/runtime-tools'
-      - '@swc-next/parser-binding-wasm'
+      - '@swc-next/parser-wasm'
       - core-js
       - happy-dom
       - jiti
@@ -2912,17 +3160,17 @@ packages:
       is-regex: 1.1.4
     dev: false
 
-  /sass-embedded-all-unknown@1.100.0:
-    resolution: {integrity: sha512-auFtXY/kwYILmSVjtBDwyj0axcLbYYiffOKWoaXHnI5bsYwiRbBh3EneR1rpbX2ZIZCrwX93i5pxKLTZF/662Q==}
+  /sass-embedded-all-unknown@1.109.0:
+    resolution: {integrity: sha512-lpxxGJcMLdWBPDS2nsQnq1fM3SB//hvKfCIz+EvHh9vSOURbGc0QjF3wAlz+/PwcjFG5IaE1agh6bnzToflr3Q==}
     cpu: ['!arm', '!arm64', '!riscv64', '!x64']
     requiresBuild: true
     dependencies:
-      sass: 1.100.0
+      sass: 1.109.0
     dev: true
     optional: true
 
-  /sass-embedded-android-arm64@1.100.0:
-    resolution: {integrity: sha512-W+Ru9JwTnfU0UX3jSZcbqFdtKFMcYdfFwytc57h2DgnqCOIiAqI2E06mABZBZC+r3LwXCBuS5GbXAGeVgvVDkA==}
+  /sass-embedded-android-arm64@1.109.0:
+    resolution: {integrity: sha512-HfiWMZsiBtKdrm4z5j/z0zU7Wif7FOJazTnNHDkp/epgi7SthxCnQp/35p0cr002os0y9Ogl534WtGeTJUEGGA==}
     engines: {node: '>=14.0.0'}
     cpu: [arm64]
     os: [android]
@@ -2930,8 +3178,8 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-android-arm@1.100.0:
-    resolution: {integrity: sha512-70f3HgX2pFNmzpGQ86n5e6QfWn2fP4QUQGfFQK0P1XH73ZLIzLo2YqygrGKGKeeqtc5eU2Wl1/xQzhzuKnO4kw==}
+  /sass-embedded-android-arm@1.109.0:
+    resolution: {integrity: sha512-JzS6TcnAAtQyeSqs55OZru1rUVdw4PaggkePV5x/cmAmS+ZwkjRLVla9jnDHyvJiIS3uXIMPo9eF0y9vqpQ/cg==}
     engines: {node: '>=14.0.0'}
     cpu: [arm]
     os: [android]
@@ -2939,8 +3187,8 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-android-riscv64@1.100.0:
-    resolution: {integrity: sha512-icU3o0V/uCSytSpf+tX5Lf51BvyQEbLzDUJfUi9etSauYBGHpPKkdtdZH0si4v98phq11Kl8rSV1SggksxF1Hg==}
+  /sass-embedded-android-riscv64@1.109.0:
+    resolution: {integrity: sha512-znpibmiYhnJpVFUu5OWnsLVaY8UhL9apDpVa9MhtBHPYO1uSAHUj2kdySWfM9vSo/VQIfgppsB+RvI+BU+H/Vw==}
     engines: {node: '>=14.0.0'}
     cpu: [riscv64]
     os: [android]
@@ -2948,8 +3196,8 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-android-x64@1.100.0:
-    resolution: {integrity: sha512-mevF9VQk6gEYByy8+jusaHGmd7Usb2ytX/DsEOd0JtOGCtcf1kh575xJ6OUBDIcJ15uLnbau/0iy1eP6WVBvWA==}
+  /sass-embedded-android-x64@1.109.0:
+    resolution: {integrity: sha512-y04myEujNiid/UtTqKlJzKYtoc3Q1gsxn5qj9zmKwyEZahn9wYxvw/buvBAmZ84NL72aT4/BoF/bTc/raEXi5g==}
     engines: {node: '>=14.0.0'}
     cpu: [x64]
     os: [android]
@@ -2957,8 +3205,8 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-darwin-arm64@1.100.0:
-    resolution: {integrity: sha512-1PVlYi61POo93IT/FfrG1mc1tAHxeSTyUALF2aOFmXGWjVXr3bQzEQiBGCOvQbj/ix+5hNyXFXcEMEyKvtUJJA==}
+  /sass-embedded-darwin-arm64@1.109.0:
+    resolution: {integrity: sha512-te+VQs0TeAWDyI6kPqVL5RJK39Aglvt6FgjTvKdp3lTYCJCvkDy28dxMFf8u6NXAomeXtFb40Nc4959H9wh0Zw==}
     engines: {node: '>=14.0.0'}
     cpu: [arm64]
     os: [darwin]
@@ -2966,8 +3214,8 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-darwin-x64@1.100.0:
-    resolution: {integrity: sha512-x97o3JnGyImZNCIVs9wQHJUE5QCvmVIKaH1cwrz/5dK7OT1FpeNiW+u9TUomP9hG6Ekjd8EL8NBHpxTfIhdjmg==}
+  /sass-embedded-darwin-x64@1.109.0:
+    resolution: {integrity: sha512-86+qgh7nZM4hp8aqNd2QQ0ffWIq6q5mICQXxzalTlR2iIkugtu8nkURYab7sqlohNCtuSmNn7eorUVsWGGAE/A==}
     engines: {node: '>=14.0.0'}
     cpu: [x64]
     os: [darwin]
@@ -2975,8 +3223,8 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-linux-arm64@1.100.0:
-    resolution: {integrity: sha512-Dwjmj8Z6VRy7rAi53JAdEwIyUjpfl7PhpSc2/LpQPQx+aO5Dp7Spaipkax0ufJl1SoDUdchCsM4y/88YaluorQ==}
+  /sass-embedded-linux-arm64@1.109.0:
+    resolution: {integrity: sha512-RtYH+oLqoPwhKewE/y5pAwwpOr6kSVlZr4/UF0EJ03A/NnS6vIq/lgVjUI6BKh+ggUS4a4hTPLEkRQQ0PPHXHA==}
     engines: {node: '>=14.0.0'}
     cpu: [arm64]
     os: [linux]
@@ -2984,8 +3232,8 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-linux-arm@1.100.0:
-    resolution: {integrity: sha512-9Ul7O1eKrc5YlhwWjkp8tZPSe3UEwSZ1uwUZOQom1HL0pRlBA6F/IlGZYFTLwnHMIP1fc77MMNaBRfc05mKMpw==}
+  /sass-embedded-linux-arm@1.109.0:
+    resolution: {integrity: sha512-2oHX0wIeJCObHaYKVlouBSIrXS56t9MPGyThQyhlX9Q6Wuh1x/D++jsJN7Mz+GQUIMX+0z3EpsY6ZShly5nVSw==}
     engines: {node: '>=14.0.0'}
     cpu: [arm]
     os: [linux]
@@ -2993,8 +3241,8 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-linux-musl-arm64@1.100.0:
-    resolution: {integrity: sha512-XpACJB2KjSLjf2e9uuvGVdOURsoNrFqgRiihhXyUHK9W0t3LIHb7z5MA/7XGPIT9bWSOO2zyw+rH/FHtDV/Yrg==}
+  /sass-embedded-linux-musl-arm64@1.109.0:
+    resolution: {integrity: sha512-MLYK65DJmKSdiMLgw3ynPu48ReWhC0KaTb4hPCC6RMbC69KWQU9KFVlLQ2bjDKilxzvEnurYVRYFRcYJ4qAr2w==}
     engines: {node: '>=14.0.0'}
     cpu: [arm64]
     os: [linux]
@@ -3002,8 +3250,8 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-linux-musl-arm@1.100.0:
-    resolution: {integrity: sha512-sl0JgbGloPyJg66XXx5UDSDScZ0oU85DpMQU4JU/sCUCFj1Z8zZ69SJWKTCNE4/jwnce7WI2zPCV5AG+RHOZJw==}
+  /sass-embedded-linux-musl-arm@1.109.0:
+    resolution: {integrity: sha512-gbbhvcPXpyHC9EWpcrmCwZDM9dMz2y9RjzQqmuLVAbtxsS+KbH/ruQy4cdZOyMJZ+tZqRpv+2dY65MjV36yMnA==}
     engines: {node: '>=14.0.0'}
     cpu: [arm]
     os: [linux]
@@ -3011,8 +3259,8 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-linux-musl-riscv64@1.100.0:
-    resolution: {integrity: sha512-ShvI0Kx04mwoCARwZ0UjiT97isQvzO80tAt91zmFyHLN9kelc/IrQi940farSm2xQVPCKdeVyeG0ekBsokSpYQ==}
+  /sass-embedded-linux-musl-riscv64@1.109.0:
+    resolution: {integrity: sha512-dHeebC4f2UQEPgTVguFkIH456P47lcmrI8F0leTQK0KCb9wdCyz+AWkbam4Jd/DxE0XeE9FS7YNlAKZTHHGWkA==}
     engines: {node: '>=14.0.0'}
     cpu: [riscv64]
     os: [linux]
@@ -3020,8 +3268,8 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-linux-musl-x64@1.100.0:
-    resolution: {integrity: sha512-TDBCRWNuS4RDLQXvRc1gjZlWiWTWaWGp0Bwu/IKwJxov81lsvrCs3TihTyNXtW7V5aoN4Ky3r0QOkNb3mwmBnA==}
+  /sass-embedded-linux-musl-x64@1.109.0:
+    resolution: {integrity: sha512-7MvyZgb6cWBKOhEwKQ5TWTSIwSdJH2a8aEyJdYkvjslDa4R9rhewgH0irbzblPdVnb4RE8mq7tBVe7xFZhl4qw==}
     engines: {node: '>=14.0.0'}
     cpu: [x64]
     os: [linux]
@@ -3029,8 +3277,8 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-linux-riscv64@1.100.0:
-    resolution: {integrity: sha512-j4ENJGOheO+fm3j/yorLxCjBP6/XskrZx7dTLlT+lXYwN/qqCqoA/gsNLI0McS3DFM6GBwPiffzWsdWS8t6sEQ==}
+  /sass-embedded-linux-riscv64@1.109.0:
+    resolution: {integrity: sha512-L7gamgvuMxti0BltOar2Dl3E/8hZkDYIgXstm2XpEXAdunkxFI1oAaW0XhKiSRpINycXfISQ3AMxTMamFA8cRg==}
     engines: {node: '>=14.0.0'}
     cpu: [riscv64]
     os: [linux]
@@ -3038,8 +3286,8 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-linux-x64@1.100.0:
-    resolution: {integrity: sha512-0vUSN8j0WGtCJIOPh//EmUvYGHW0QOe5iul8qyhPk50MAcw49MA0r34AhftjDdx94ILPF6vApFs0gwHPQRlpVA==}
+  /sass-embedded-linux-x64@1.109.0:
+    resolution: {integrity: sha512-QZxw2a5tCcsq8Is8Fs2npdEFWI1fZHh35oK1QzsJbCIJclxJsZjYMNCCtsO8/t7aFO6YProZdEVvp0kRV0N8+A==}
     engines: {node: '>=14.0.0'}
     cpu: [x64]
     os: [linux]
@@ -3047,17 +3295,17 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-unknown-all@1.100.0:
-    resolution: {integrity: sha512-c+naBgWId4MIpToXcI0DgqetjdAkwTTAxFAuOaBz7HUXLdyG1oZRrEvSsbe41nEdQOKH0vgofVFCeSQgoXOG9A==}
+  /sass-embedded-unknown-all@1.109.0:
+    resolution: {integrity: sha512-sLtA+uPq1ojfyJz33Oel1qVMLMHsp8YUk7x8T4Zg75wYMRfTJaKaUe+LFIr1dH5+o/UhX730DSuxkZMMV7jv3Q==}
     os: ['!android', '!darwin', '!linux', '!win32']
     requiresBuild: true
     dependencies:
-      sass: 1.100.0
+      sass: 1.109.0
     dev: true
     optional: true
 
-  /sass-embedded-win32-arm64@1.100.0:
-    resolution: {integrity: sha512-iE+yxj+hUXwwbqpHkXxgAWTzeRfcWxJ7SSTQEPMk48lwq3oCrWLlz5sQuWHbuTK/i0GKQfROdP+hOmPi89yjUg==}
+  /sass-embedded-win32-arm64@1.109.0:
+    resolution: {integrity: sha512-n3Qole8+YRPWqSpix6KfMP6jQmXvP0xMgFl+UlkjFGXbxjdZqtaAyeF3HRf6uQFURiAI0WWdN2oxbZy/wX8EOg==}
     engines: {node: '>=14.0.0'}
     cpu: [arm64]
     os: [win32]
@@ -3065,8 +3313,8 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded-win32-x64@1.100.0:
-    resolution: {integrity: sha512-qI4F8MI7/KYoy9NdjJfhSspG42WPkADSNDvwEV7qWvCSFC83koJssRsKO2/PfY+niZz6BG65Ic/D+A11h959hw==}
+  /sass-embedded-win32-x64@1.109.0:
+    resolution: {integrity: sha512-EC9Wp+qtI1GQqL6jGq+v5iwUmrpX+WWvLoJsN1oUODld7N8vhxRai7PyrEuAghlcrvQb4l+oVrokVzoWAp3T7Q==}
     engines: {node: '>=14.0.0'}
     cpu: [x64]
     os: [win32]
@@ -3074,41 +3322,41 @@ packages:
     dev: true
     optional: true
 
-  /sass-embedded@1.100.0:
-    resolution: {integrity: sha512-Ut8wlQSk19tm7jMK6mz6cF1+e+E7tUnW2tM02zQDPnOTcVbV8qCQG8UWxZkkNlY50+hV3hqP24OOkUlMz8xBpw==}
-    engines: {node: '>=16.0.0'}
+  /sass-embedded@1.109.0:
+    resolution: {integrity: sha512-BLjwxYEGU+NHztChPdJbIicO1Mf8eqmX0wCiB4U6zYqPf1qnEsU0PdLYRLvm1/1aYKOh/dlFTat+NU3wIHTs4Q==}
+    engines: {node: '>=20.19.0'}
     hasBin: true
     dependencies:
       '@bufbuild/protobuf': 2.11.0
-      colorjs.io: 0.5.2
+      colorjs.io: 0.7.1
       immutable: 5.1.5
       rxjs: 7.8.1
       supports-color: 8.1.1
       sync-child-process: 1.0.2
       varint: 6.0.0
     optionalDependencies:
-      sass-embedded-all-unknown: 1.100.0
-      sass-embedded-android-arm: 1.100.0
-      sass-embedded-android-arm64: 1.100.0
-      sass-embedded-android-riscv64: 1.100.0
-      sass-embedded-android-x64: 1.100.0
-      sass-embedded-darwin-arm64: 1.100.0
-      sass-embedded-darwin-x64: 1.100.0
-      sass-embedded-linux-arm: 1.100.0
-      sass-embedded-linux-arm64: 1.100.0
-      sass-embedded-linux-musl-arm: 1.100.0
-      sass-embedded-linux-musl-arm64: 1.100.0
-      sass-embedded-linux-musl-riscv64: 1.100.0
-      sass-embedded-linux-musl-x64: 1.100.0
-      sass-embedded-linux-riscv64: 1.100.0
-      sass-embedded-linux-x64: 1.100.0
-      sass-embedded-unknown-all: 1.100.0
-      sass-embedded-win32-arm64: 1.100.0
-      sass-embedded-win32-x64: 1.100.0
+      sass-embedded-all-unknown: 1.109.0
+      sass-embedded-android-arm: 1.109.0
+      sass-embedded-android-arm64: 1.109.0
+      sass-embedded-android-riscv64: 1.109.0
+      sass-embedded-android-x64: 1.109.0
+      sass-embedded-darwin-arm64: 1.109.0
+      sass-embedded-darwin-x64: 1.109.0
+      sass-embedded-linux-arm: 1.109.0
+      sass-embedded-linux-arm64: 1.109.0
+      sass-embedded-linux-musl-arm: 1.109.0
+      sass-embedded-linux-musl-arm64: 1.109.0
+      sass-embedded-linux-musl-riscv64: 1.109.0
+      sass-embedded-linux-musl-x64: 1.109.0
+      sass-embedded-linux-riscv64: 1.109.0
+      sass-embedded-linux-x64: 1.109.0
+      sass-embedded-unknown-all: 1.109.0
+      sass-embedded-win32-arm64: 1.109.0
+      sass-embedded-win32-x64: 1.109.0
     dev: true
 
-  /sass@1.100.0:
-    resolution: {integrity: sha512-B5j0rYMlinhhOo9tjQebMVVn0TfyXAF+wB3b2ggZUuJ/is/Y+7+JGjirAMxHZ9Z3hIP98NPfamlAkBHa1lAaXQ==}
+  /sass@1.109.0:
+    resolution: {integrity: sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==}
     engines: {node: '>=20.19.0'}
     hasBin: true
     requiresBuild: true
@@ -3219,6 +3467,13 @@ packages:
   /source-map-js@1.2.1:
     resolution: {integrity: sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA==}
     engines: {node: '>=0.10.0'}
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  /source-map-js@1.3.0:
+    resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
+    engines: {node: '>=6.0.0'}
     dev: true
 
   /source-map-support@0.3.3:
@@ -3283,8 +3538,8 @@ packages:
     engines: {node: '>=6'}
     dev: false
 
-  /styled-components@6.6.0(react-dom@19.3.1)(react@19.3.1):
-    resolution: {integrity: sha512-drKKsqvDBxVRn4ySU67iQ5nQBuo/1xyYeBfdhDde112PkqrS3+95KPnpDs5hFRcmrW+q6+gbyywYYYR14oWFtw==}
+  /styled-components@6.7.0(react-dom@19.3.1)(react@19.3.1):
+    resolution: {integrity: sha512-bXQPHHWVSyNtLfCd8GM4yg4i5Cq+y7pDuj5gs/hm5+3vQ3G4QieAQ9QybKl4p1THR3qqEiDa/w4kqVDjZ/sO5Q==}
     engines: {node: '>= 16'}
     peerDependencies:
       css-to-react-native: '>= 3.2.0'
@@ -3462,7 +3717,7 @@ packages:
     engines: {node: '>= 10.0.0'}
     dev: false
 
-  /use-callback-ref@1.3.2(@types/react@19.3.0)(react@19.3.1):
+  /use-callback-ref@1.3.2(@types/react@19.3.4)(react@19.3.1):
     resolution: {integrity: sha512-elOQwe6Q8gqZgDA8mrh44qRTQqpIHDcZ3hXTLjBe1i4ph8XpNJnO+aQf3NaG+lriLopI4HMx9VjQLfPQ6vhnoA==}
     engines: {node: '>=10'}
     peerDependencies:
@@ -3472,12 +3727,12 @@ packages:
       '@types/react':
         optional: true
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.4
       react: 19.3.1
       tslib: 2.8.1
     dev: false
 
-  /use-sidecar@1.1.2(@types/react@19.3.0)(react@19.3.1):
+  /use-sidecar@1.1.2(@types/react@19.3.4)(react@19.3.1):
     resolution: {integrity: sha512-epTbsLuzZ7lPClpz2TyryBfztm7m+28DlEv2ZCQ3MDr5ssiwyOwGH/e5F9CkfWjJ1t4clvI58yF822/GUkjjhw==}
     engines: {node: '>=10'}
     peerDependencies:
@@ -3487,7 +3742,7 @@ packages:
       '@types/react':
         optional: true
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.4
       detect-node-es: 1.1.0
       react: 19.3.1
       tslib: 2.8.1

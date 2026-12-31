@@ -16,8 +16,8 @@
     "@rspress/core": "workspace:*",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3",
-    "@types/react": "18.3.31",
-    "@rsbuild/plugin-sass": "^2.0.1",
+    "@types/react": "18.3.33",
+    "@rsbuild/plugin-sass": "^2.1.1",
     "framer-motion": "12.43.0"
   },
   "files": [
